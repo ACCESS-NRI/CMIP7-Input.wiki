@@ -1,0 +1,24 @@
+# Forcings and inputs corresponding to input4MIPS datasets
+
+## input4MIPS top level documentation
+
+### [input4MIPS Controlled Vocabularies](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/)
+
+#### [input4MIPS Controlled Vocabularies - dataset overviews](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/dataset-overviews/)
+
+#### [input4MIPs CMIP6Plus delivery summary: v6.6.4a1](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/database-views/input4MIPs_delivery-summary_CMIP6Plus.html)
+
+## Forcing and input documentation organized by dataset
+
+1. Anthropogenic short-lived climate forcer (SLCF) and CO2 emissions
+1. Open biomass burning emissions
+1. Land use
+1. Greenhouse gas concentrations
+1. CO2 isotopes
+1. Stratospheric volcanic SO2 emissions and aerosol optical properties
+1. Ozone concentrations
+1. Nitrogen deposition
+1. Solar
+1. AMIP sea-surface temperature and sea-ice boundary forcing
+1. Aerosol optical properties/MACv2-SP
+1. Population density
