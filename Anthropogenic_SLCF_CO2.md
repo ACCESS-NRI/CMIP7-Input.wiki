@@ -2,8 +2,43 @@
 
 ## [input4MIPS dataset overview](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/dataset-overviews/anthropogenic-slcf-co2-emissions/)
 
+## Related ACCESS projects
+### CMIP7
 
-## Related MOSRS project pages
+#### ACCESS-ESM1.6
+
+#### ACCESS-CM3
+
+### CMIP6
+
+#### ACCESS-ESM1.5
+
+#### ACCESS-CM2
+
+## Related NCI file system locations
+### CMIP6
+
+#### Forcings
+
+
+#### Ancillaries
+##### AerosolChemistryEmissions
+
+```
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/clim_1750-1850/AerosolChemistryEmissions
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/clim_1985-2014/AerosolChemistryEmissions
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp119/AerosolChemistryEmissions
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp126/AerosolChemistryEmissions
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp245/AerosolChemistryEmissions
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp370/AerosolChemistryEmissions
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp534os/AerosolChemistryEmissions
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp585/AerosolChemistryEmissions
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/timeseries_1850-2014/AerosolChemistryEmissions
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/timeslice_2014/AerosolChemistryEmissions
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/rfmip/AerosolChemistryEmissions
+```
+
+## Related MOSRS projects
 
 ### CMIP6
 
@@ -23,38 +58,5 @@
 #### Related UK CMIP6 experiments
  
 ##### [UK CMIP6 Emissions-driven Historical](https://code.metoffice.gov.uk/trac/ukcmip6/wiki/runs/u-bh519)
-
-## Related ACCESS projects
-### CMIP7
-
-#### ACCESS-ESM1.6
-
-#### ACCESS-CM3
-
-### CMIP6
-
-#### ACCESS-ESM1.5
-
-#### ACCESS-CM2
-
-## Related NCI file system locations
-### CMIP6
-
-#### Ancillaries
-##### AerosolChemistryEmissions
-
-```
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/clim_1750-1850/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/clim_1985-2014/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp119/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp126/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp245/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp370/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp534os/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp585/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/timeseries_1850-2014/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/timeslice_2014/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/rfmip/AerosolChemistryEmissions
-```
 
 
