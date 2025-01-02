@@ -3,4 +3,15 @@
 ## [input4MIPS dataset overview](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/dataset-overviews/anthropogenic-slcf-co2-emissions/)
 
 
+## Related MOSRS project pages
+
+### CMIP6
+
+#### [ANCIL Co2Emissions CMIP6 forcing dataset](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/ForcingData/Co2Emissions)
+
+#### [ANCIL Contrib Co2Emissions conversion script](https://code.metoffice.gov.uk/trac/ancil/log/contrib/branches/dev/richellis/r5207_co2_gridding/Co2Emissions)
+
+#### [UK CMIP6 Emissions-driven Historical](https://code.metoffice.gov.uk/trac/ukcmip6/wiki/runs/u-bh519)
+
+
 
