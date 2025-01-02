@@ -10,8 +10,8 @@
 
 ## Forcing and input documentation organized by dataset
 
-1. Anthropogenic short-lived climate forcer (SLCF) and CO2 emissions
-1. Open biomass burning emissions
+1. [Anthropogenic short-lived climate forcer (SLCF) and CO2 emissions](Anthropogenic_SLCF_CO2)
+1. [Open biomass burning emissions](OpenBiomass)
 1. Land use
 1. Greenhouse gas concentrations
 1. CO2 isotopes
