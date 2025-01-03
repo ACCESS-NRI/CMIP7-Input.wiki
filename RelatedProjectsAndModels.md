@@ -1,6 +1,6 @@
-# Related Projects
+# Related Projects and Models
 
-## ACCESS projects
+## ACCESS projects and models
 ### CMIP7
 
 #### ACCESS-ESM1.6
