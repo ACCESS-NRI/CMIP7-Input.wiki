@@ -10,15 +10,15 @@
 
 ## Forcing and input documentation organized by dataset
 
-1. [Anthropogenic short-lived climate forcer (SLCF) and CO2 emissions](Forcings_AnthropogenicSLCF_CO2)
-1. [Open biomass burning emissions](Forcings_OpenBiomass)
+1. [Anthropogenic short-lived climate forcer (SLCF) and CO2 emissions](Forcings_AnthropogenicSLCF_CO2Emissions)
+1. [Open biomass burning emissions](Forcings_OpenBiomassBurningEmissions)
 1. [Land use](Forcings_Landuse)
-1. [Greenhouse gas concentrations](Forcings_GreenhouseGasConc)
+1. [Greenhouse gas concentrations](Forcings_GreenhouseGasConcentrations)
 1. [CO2 isotopes](Forcings_CO2Isotopes)
-1. [Stratospheric volcanic SO2 emissions and aerosol optical properties](Forcings_VolcanicSO2Aerosol)
-1. [Ozone concentrations](Forcings_OzoneConc)
+1. [Stratospheric volcanic SO2 emissions and aerosol optical properties](Forcings_VolcanicSO2EmissionsAOD)
+1. [Ozone concentrations](Forcings_Ozone)
 1. [Nitrogen deposition](Forcings_NitrogenDeposition)
 1. [Solar](Forcings_Solar)
-1. [AMIP sea-surface temperature and sea-ice boundary forcing](Forcings_AMIP_SST_SeaIce)
-1. [Aerosol optical properties/MACv2-SP](Forcings_AerosolOptical)
-1. [Population density](Forcings_PopulationDensity)
+1. [AMIP sea-surface temperature and sea-ice boundary forcing](Forcings_AMIP_SST_SeaIceBoundaryForcing)
+1. [Aerosol optical properties/MACv2-SP](Forcings_AerosolOpticalPropertiesMACv2SP)
+1. [Population density](Forcings_Population)
