@@ -13,7 +13,7 @@
 1. [Anthropogenic short-lived climate forcer (SLCF) and CO2 emissions](Forcings_AnthropogenicSLCF_CO2)
 1. [Open biomass burning emissions](Forcings_OpenBiomass)
 1. [Land use](Forcings_Landuse)
-1. [Greenhouse gas concentrations](Forcings_GreenhouseGasConc]
+1. [Greenhouse gas concentrations](Forcings_GreenhouseGasConc)
 1. [CO2 isotopes](Forcings_CO2Isotopes)
 1. [Stratospheric volcanic SO2 emissions and aerosol optical properties](Forcings_VolcanicSO2Aerosol)
 1. [Ozone concentrations](Forcings_OzoneConc)
