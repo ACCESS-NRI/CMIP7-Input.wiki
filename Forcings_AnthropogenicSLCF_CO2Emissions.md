@@ -51,6 +51,8 @@
 
 ##### [ANCIL AerosolChemistryEmissions CMIP6 forcing data](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/ForcingData/AerosolChemistryEmissions)
 
+##### [ANCIL AerosolChemistryEmissions CMIP6 Script](https://code.metoffice.gov.uk/trac/ancil/browser/contrib/trunk/Projects/CMIP/CMIP6/AerosolChemistryEmissions)
+
 #### Chemistry emissions
 
 ##### [ANCIL ChemistryEmissions CMIP6 forcing data](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/ForcingData/ChemistryEmissions)
