@@ -1,6 +1,6 @@
 # Model Intercomparison Projects
 
-## CMIP7
+## [CMIP7](https://wcrp-cmip.org/cmip7/)
 
 ## CMIP6
 ### [CMIP6 Endorsed MIPs](https://www.wcrp-climate.org/component/content/article/316-modelling-wgcm-cmip6-endorsed-mips)
