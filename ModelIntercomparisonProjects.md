@@ -19,6 +19,4 @@
 
 #### ACCESS ESM1.5 configurations
 
-#### ACCESS ESM1.5 experiments
-
-[ESM1.5 SSP585 ESM runs](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/398)
+#### [ACCESS ESM1.5 experiments](https://github.com/ACCESS-NRI/CMIP7-Input/wiki/ACCESS_ESM1.5_Experiments)
