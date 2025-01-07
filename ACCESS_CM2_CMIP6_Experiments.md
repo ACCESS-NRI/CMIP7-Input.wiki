@@ -14,9 +14,15 @@
 [u-aj458/gregorian](https://code.metoffice.gov.uk/trac/roses-u/browser/a/j/4/5/8/gregorian) `GA7.1 N96ORCA1 UM10.6 AMIP Climate Development (1988 - 2008) at NCI`
 
 ### piControl
+[PI control configuration #330](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/330)
+
+[u-aq959](https://code.metoffice.gov.uk/trac/roses-u/browser/a/q/9/5/9) `ACCESS CM2-GA7.1 N96 UM10.6 + 1 degree MOM5 CICE5 PI control simulation NCI version (Broadwell)`
+
 [CABLE PIcontrol suite #367](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/367)
 
 [u-bf481](https://code.metoffice.gov.uk/trac/roses-u/browser/b/f/4/8/1) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 PI control simulation NCI version (Broadwell). NCAR LAI. +2% ocean albedo. Fixed rainfall scaling.`
+
+Lineage: `u-aq959/trunk@57032` -> `u-ar676/trunk@57718` -> `u-at657/trunk@63944` -> `u-at658/trunk@63945` -> `u-ax614/trunk@77764` -> `u-ax722/trunk@77766` -> `u-ax871/trunk@88392` -> `u-ba648/trunk@88393` -> `u-bb194/trunk@94692` -> `u-bd052/trunk@98514` -> `u-be106/trunk@103139` -> `u-bf481`
 
 ## CMIP6 Historical Simulation
 
