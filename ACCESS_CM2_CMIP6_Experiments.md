@@ -10,40 +10,11 @@
 
 ### amip
 
-### esm-piControl
-
 ### piControl
 
 ## CMIP6 Historical Simulation
 
-### esm-historical
-
 ### historical
-
-
-## C4MIP
-### 1pctCO2-bgc
-
-### 1pctCO2-rad
-
-### esm-1pct-brch-1000PgC
-
-### esm-1pct-brch-750PgC
-
-### esm-1pct-brch-2000PgC
-
-### esm-ssp585
-
-### hist-bgc
-
-### ssp585-bgc
-
-## CDRMIP
-### CDR-reversibility
-
-### pi-pulse negative
-
-### pi-pulse positive
 
 ## DAMIP
 
@@ -53,28 +24,20 @@
 
 ### hist-nat
 
-### ssp245-cov-modgreen
+## FAFMIP
+### faf-all
 
-### ssp245-cov-fossil
+### faf-heat
 
-### ssp245-cov-strgreen
+### faf-NA50pct
 
-### ssp245-covid
+### faf-NA0pct
 
-## LUMIP
+### faf-passiveheat
 
-### esm-ssp585-ssp126Lu
+### faf-stress
 
-### hist-noLu
-
-### ssp126-ssp370Lu
-
-### ssp370-ssp126Lu
-
-## PMIP
-### lig127k
-
-### midHolocene
+### faf-water
 
 ## RFMIP
 ### piClim-4xCO2
@@ -87,7 +50,6 @@
 
 ### piClim-ghg
 
-### piClim-lu
 
 ## ScenarioMIP
 
