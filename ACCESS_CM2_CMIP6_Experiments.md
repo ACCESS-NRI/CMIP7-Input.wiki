@@ -11,16 +11,35 @@
 ### amip
 
 ### piControl
+[CABLE PIcontrol suite #367](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/367)
+
+[u-bf481](https://code.metoffice.gov.uk/trac/roses-u/browser/b/f/4/8/1) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 PI control simulation NCI version (Broadwell). NCAR LAI. +2% ocean albedo. Fixed rainfall scaling.`
 
 ## CMIP6 Historical Simulation
 
 ### historical
+[CABLE historical suite #369](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/369)
+
+[u-bh650](https://code.metoffice.gov.uk/trac/roses-u/browser/b/h/6/5/0/trunk) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 Historical simulation NCI version (Broadwell).`
 
 ## DAMIP
 
 ### hist-aer
+[CM2 DAMIP-AER #379](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/379)
 
+[u-bw966](https://code.metoffice.gov.uk/trac/roses-u/browser/b/w/9/6/6/trunk) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 Historical simulation NCI version (Broadwell). Aerosol fixes. DAMIP hist-aer r1`
+
+[u-bx128](https://code.metoffice.gov.uk/trac/roses-u/browser/b/x/1/2/8/trunk) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 Historical simulation NCI version. Aerosol fixes. DAMIP hist-aer r2`
+
+[u-bx129](https://code.metoffice.gov.uk/trac/roses-u/browser/b/x/1/2/9/trunk) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 Historical simulation NCI version. Aerosol fixes. DAMIP hist-aer r2`
 ### hist-GHG
+[CM2 DAMIP-GHG #378](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/378)
+
+[u-bu010](https://code.metoffice.gov.uk/trac/roses-u/browser/b/u/0/1/0/trunk) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 Historical simulation NCI version (Broadwell). Aerosol fixes. DAMIP hist-GHG` 
+
+[u-bu839](https://code.metoffice.gov.uk/trac/roses-u/browser/b/u/8/3/9/trunk) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 Historical simulation NCI version (Broadwell). Aerosol fixes. DAMIP hist-GHG r2` 
+
+[u-bu840](https://code.metoffice.gov.uk/trac/roses-u/browser/b/u/8/4/0/trunk) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 Historical simulation NCI version (Broadwell). Aerosol fixes. DAMIP hist-GHG r3`
 
 ### hist-nat
 
