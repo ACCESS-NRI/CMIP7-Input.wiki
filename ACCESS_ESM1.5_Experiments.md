@@ -1,4 +1,4 @@
-# ACCESS-ESM1.5 Experiments
+# ACCESS-ESM1.5 Configurations and experiments
 
 ## [ESM1.5 experiment submissions](https://research.csiro.au/access/wiki/access-cmip6-public-wiki/esm1-5-submission-status/)
 
