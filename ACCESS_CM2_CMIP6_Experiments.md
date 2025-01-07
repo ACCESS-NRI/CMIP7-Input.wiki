@@ -9,6 +9,9 @@
 ### abrupt-4xCO2
 
 ### amip
+[AMIP GA7.1 run with JULES #325](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/325)
+
+[u-aj458/gregorian](https://code.metoffice.gov.uk/trac/roses-u/browser/a/j/4/5/8/gregorian) `GA7.1 N96ORCA1 UM10.6 AMIP Climate Development (1988 - 2008) at NCI`
 
 ### piControl
 [CABLE PIcontrol suite #367](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/367)
@@ -98,3 +101,7 @@
 
 [u-bz734](https://code.metoffice.gov.uk/trac/roses-u/browser/b/z/7/3/4/trunk) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 SSP5-8.5 extension 2100-2300`
 ## non-CMIP
+
+[Create UM land sea mask and surface ancillaries #383](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/383)
+
+[u-cd511](https://code.metoffice.gov.uk/trac/roses-u/browser/c/d/5/1/1/trunk) `GA7.0 N96 ACCESS CM2 ancillary suite`
