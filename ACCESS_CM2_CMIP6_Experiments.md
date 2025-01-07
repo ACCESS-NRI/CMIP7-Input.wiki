@@ -42,6 +42,13 @@
 [u-bu840](https://code.metoffice.gov.uk/trac/roses-u/browser/b/u/8/4/0/trunk) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 Historical simulation NCI version (Broadwell). Aerosol fixes. DAMIP hist-GHG r3`
 
 ### hist-nat
+[CM2 DAMIP-NAT #380](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/380)
+
+[u-by350](https://code.metoffice.gov.uk/trac/roses-u/browser/b/y/3/5/0/trunk) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 Historical simulation NCI version (Broadwell). Aerosol fixes. DAMIP hist-NAT` 
+
+[u-by438](https://code.metoffice.gov.uk/trac/roses-u/browser/b/y/4/3/8/trunk) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 Historical simulation NCI version (Broadwell). Aerosol fixes. DAMIP hist-NAT r2`
+
+[u-by563](https://code.metoffice.gov.uk/trac/roses-u/browser/b/y/5/6/3/trunk) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 Historical simulation NCI version (Broadwell). Aerosol fixes. DAMIP hist-NAT r3`
 
 ## FAFMIP
 ### faf-all
@@ -75,7 +82,9 @@
 ### ssp126
 
 ### ssp126-ext
+[CM2 SSP1-2.6 extension #388](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/388)
 
+[u-bz683](https://code.metoffice.gov.uk/trac/roses-u/browser/b/z/6/8/3/trunk) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 SSP1-2.6 extension 2100-2300`
 ### ssp245
 
 ### ssp370
@@ -85,5 +94,7 @@
 ### ssp585
 
 ### ssp585-ext
+[CM2 SSP5-8.5 extension #389](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/389)
 
+[u-bz734](https://code.metoffice.gov.uk/trac/roses-u/browser/b/z/7/3/4/trunk) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 SSP5-8.5 extension 2100-2300`
 ## non-CMIP
