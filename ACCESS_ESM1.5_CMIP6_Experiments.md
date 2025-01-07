@@ -1,6 +1,6 @@
 # ACCESS-ESM1.5 CMIP6 configurations and experiments
 
-## [ESM1.5 experiment submissions](https://research.csiro.au/access/wiki/access-cmip6-public-wiki/esm1-5-submission-status/)
+## [ESM1.5 CMIP6 experiment submissions](https://research.csiro.au/access/wiki/access-cmip6-public-wiki/esm1-5-submission-status/)
 
 ## CMIP DECK
 
