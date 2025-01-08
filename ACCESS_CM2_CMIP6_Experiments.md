@@ -2,6 +2,7 @@
 
 ## [CM2 CMIP6 experiment submissions](https://research.csiro.au/access/wiki/access-cmip6-public-wiki/cm2-submission-status/)
 
+## [ACCESS-CM2 model output prepared for CMIP6 under 'CMIP'](https://data.csiro.au/collection/csiro:45082?_st=browse&_str=16&_si=16&browseType=kw&browseValue=CMIP6)
 ## CMIP DECK
 
 ### 1pctCO2
@@ -38,7 +39,7 @@ Lineage: `u-aq959/trunk@57032` -> `u-ar676/trunk@57718` -> `u-at657/trunk@63944`
 [u-bh650](https://code.metoffice.gov.uk/trac/roses-u/browser/b/h/6/5/0/trunk) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 Historical simulation NCI version (Broadwell).`
 
 ## DAMIP
-
+### [ACCESS-CM2 model output prepared for CMIP6 under 'DAMIP'](https://data.csiro.au/collection/csiro:51894?_st=browse&_str=16&_si=7&browseType=kw&browseValue=CMIP6)
 ### hist-aer
 [CM2 DAMIP-AER #379](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/379)
 
@@ -66,6 +67,7 @@ Lineage: `u-aq959/trunk@57032` -> `u-ar676/trunk@57718` -> `u-at657/trunk@63944`
 [u-by563](https://code.metoffice.gov.uk/trac/roses-u/browser/b/y/5/6/3/trunk) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 Historical simulation NCI version (Broadwell). Aerosol fixes. DAMIP hist-NAT r3`
 
 ## FAFMIP
+### [ACCESS-CM2 model output prepared for CMIP6 under 'FAFMIP'](https://data.csiro.au/collection/csiro:51899?_st=browse&_str=16&_si=10&browseType=kw&browseValue=CMIP6)
 ### faf-all
 
 ### faf-heat
@@ -81,6 +83,7 @@ Lineage: `u-aq959/trunk@57032` -> `u-ar676/trunk@57718` -> `u-at657/trunk@63944`
 ### faf-water
 
 ## RFMIP
+[ACCESS-CM2 model output prepared for CMIP6 under 'RFMIP'](https://data.csiro.au/collection/csiro:51897?_st=browse&_str=16&_si=9&browseType=kw&browseValue=CMIP6)
 ### piClim-4xCO2
 
 ### piClim-aer
@@ -93,7 +96,7 @@ Lineage: `u-aq959/trunk@57032` -> `u-ar676/trunk@57718` -> `u-at657/trunk@63944`
 
 
 ## ScenarioMIP
-
+### [ACCESS-CM2 model output prepared for CMIP6 under 'ScenarioMIP'](https://data.csiro.au/collection/csiro:45503?_st=browse&_str=16&_si=4&browseType=kw&browseValue=CMIP6)
 ### ssp126
 
 ### ssp126-ext
