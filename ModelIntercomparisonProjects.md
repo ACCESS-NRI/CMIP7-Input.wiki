@@ -15,10 +15,10 @@
 
 ### [LUMIP - Land-Use Model Intercomparison Project](https://www.wcrp-climate.org/modelling-wgcm-mip-catalogue/cmip6-endorsed-mips-article/1053-modelling-cmip6-lumip)
 
-##### [ACCESS ESM1.5 experiments](https://github.com/ACCESS-NRI/CMIP7-Input/wiki/ACCESS_ESM1.5_Experiments#lumip)
+##### [[ACCESS ESM1.5 CMIP6 experiments|ACCESS_ESM1.5_CMIP6_Experiments#lumip]]
 
 ### [ScenarioMIP - Scenario Model Intercomparison Project](https://wcrp-cmip.org/mips/scenariomip/)
 
 #### [The SSP Scenarios - Shared Socioeconomic Pathways](https://www.dkrz.de/en/communication/climate-simulations/cmip6-en/the-ssp-scenarios)
 
-##### [ACCESS ESM1.5 experiments](https://github.com/ACCESS-NRI/CMIP7-Input/wiki/ACCESS_ESM1.5_Experiments#scenariomip)
+##### [[ACCESS ESM1.5 CMIP6 experiments|ACCESS_ESM1.5_CMIP6_Experiments#scenariomip]]
