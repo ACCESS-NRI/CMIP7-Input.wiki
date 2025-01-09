@@ -24,18 +24,33 @@
 #### Ancillaries
 ##### AerosolChemistryEmissions
 
+The ancillary files for `n96e` are organized by scenario on Gadi as follows
 ```
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/clim_1750-1850/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/clim_1985-2014/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp119/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp126/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp245/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp370/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp534os/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp585/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/timeseries_1850-2014/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/timeslice_2014/AerosolChemistryEmissions
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/rfmip/AerosolChemistryEmissions
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/clim_1750-1850/AerosolChemistryEmissions/: v2
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/clim_1985-2014/AerosolChemistryEmissions/: v1
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp119/AerosolChemistryEmissions/: v1
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp126/AerosolChemistryEmissions/: v1
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp245/AerosolChemistryEmissions/: v1
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp370/AerosolChemistryEmissions/: v1
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp534os/AerosolChemistryEmissions/: v1
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/ssp585/AerosolChemistryEmissions/: v1
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/timeseries_1850-2014/AerosolChemistryEmissions/: v1
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/timeslice_2014/AerosolChemistryEmissions/: v1
+```
+and on Jasmin as follows:
+```
+/gws/nopw/j04/cmip6_prep_vol1/cmip6_ancils/data/ancils/n96e/ssp119/AerosolChemistryEmissions/: v1
+/gws/nopw/j04/cmip6_prep_vol1/cmip6_ancils/data/ancils/n96e/ssp126/AerosolChemistryEmissions/: v1
+/gws/nopw/j04/cmip6_prep_vol1/cmip6_ancils/data/ancils/n96e/ssp245/AerosolChemistryEmissions/: v1
+/gws/nopw/j04/cmip6_prep_vol1/cmip6_ancils/data/ancils/n96e/ssp370/AerosolChemistryEmissions/: v1
+/gws/nopw/j04/cmip6_prep_vol1/cmip6_ancils/data/ancils/n96e/ssp370_lowNTCF/AerosolChemistryEmissions/: v1
+/gws/nopw/j04/cmip6_prep_vol1/cmip6_ancils/data/ancils/n96e/ssp434/AerosolChemistryEmissions/: v1
+/gws/nopw/j04/cmip6_prep_vol1/cmip6_ancils/data/ancils/n96e/ssp534os/AerosolChemistryEmissions/: v1
+/gws/nopw/j04/cmip6_prep_vol1/cmip6_ancils/data/ancils/n96e/ssp585/AerosolChemistryEmissions/: v1
+/gws/nopw/j04/cmip6_prep_vol1/cmip6_ancils/data/ancils/n96e/timeseries_1850-2014/AerosolChemistryEmissions/: v1  v2  v3
+/gws/nopw/j04/cmip6_prep_vol1/cmip6_ancils/data/ancils/n96e/timeslice_1850/AerosolChemistryEmissions/: v1  v2  v3
+/gws/nopw/j04/cmip6_prep_vol1/cmip6_ancils/data/ancils/n96e/timeslice_2000/AerosolChemistryEmissions/: v2
+/gws/nopw/j04/cmip6_prep_vol1/cmip6_ancils/data/ancils/n96e/timeslice_2014/AerosolChemistryEmissions/: v1  v2  v3
 ```
 
 ## Related MOSRS projects
