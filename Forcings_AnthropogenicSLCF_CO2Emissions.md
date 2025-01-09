@@ -44,6 +44,16 @@
 
 #### CO2 emissions
 ##### [ANCIL Co2Emissions CMIP6 forcing data](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/ForcingData/Co2Emissions)
+Notes:
+1. The text files on Jasmin with the monthly global fluxes were moved to:
+```
+/gws/nopw/j04/cmip6_prep_vol1/cmip6_ancils/users/rjellis/
+```
+1. The original `CEDS` data on Jasmin was moved to: 
+```
+/gws/nopw/j04/cmip6_prep_vol1/cmip6_ancils/data/raw_sources/AerosolChemistryEmissions/1750_2014/2017_05-18/
+```
+1. See the [notes on Jasmin directory structure](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/Jasmin/DirectoryStructure).
 
 ##### [ANCIL Contrib Co2Emissions conversion script](https://code.metoffice.gov.uk/trac/ancil/log/contrib/branches/dev/richellis/r5207_co2_gridding/Co2Emissions)
 
