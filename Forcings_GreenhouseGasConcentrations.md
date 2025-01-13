@@ -33,5 +33,14 @@
 
 ### CMIP6
 
+#### CMIP6 forcings and ancillaries
+
+[CMIP6 forcing dataset: Greenhouse Gases (and ozone depleting substances)](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/ForcingData/GreenhouseGases)
+
+[UKSM: Preparing the GHG ancillaries for CMIP6](https://code.metoffice.gov.uk/trac/UKESM/wiki/CmipGhg)
+
+[ANCIL Contrib GreenhouseGases code](https://code.metoffice.gov.uk/trac/ancil/browser/contrib/branches/dev/tillkuhlbrodt/r3439_GHG_hist_new/GreenhouseGases)
+
+[ANCIL Contrib trunk GreenhouseGases code](https://code.metoffice.gov.uk/trac/ancil/browser/contrib/trunk/Projects/CMIP/CMIP6/GreenhouseGases)
 
 #### Related UK CMIP6 experiments
