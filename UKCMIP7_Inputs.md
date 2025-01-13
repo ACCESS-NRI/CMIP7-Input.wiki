@@ -52,7 +52,7 @@
 
 [#2449: task: Reviewing CMIP7 Easy Aerosol volcanic forcing ancils (new)](https://code.metoffice.gov.uk/trac/ancil/ticket/2449)
 
-#### 8. [[Nitrogen deposition|Forcings_NitrogenDeposition]
+#### 8. [Nitrogen deposition](Forcings_NitrogenDeposition)
 
 [#2223: task: Upgrade CMIP6 Nitrogen Deposition Ancillary Code from Python 2 to Python 3 (assigned)](https://code.metoffice.gov.uk/trac/ancil/ticket/2223)
 
