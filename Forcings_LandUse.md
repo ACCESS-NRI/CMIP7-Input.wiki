@@ -37,6 +37,7 @@
 
 [ANCIL Contrib land use disturbance fractions code](https://code.metoffice.gov.uk/trac/ancil/browser/contrib/branches/dev/simontucker/r12785_cmip6_land_use_disturbance_fractions/Unmaintained/cmip6_landuse_disturbance)
 
+[ANCIL Contrib trunk land use disturbance fractions code](https://code.metoffice.gov.uk/trac/ancil/browser/contrib/trunk/DataPreparation/cmip6_landuse_disturbance)
 [CMIP6 land use change for UKESM](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/ForcingData/LandUse)
 
 [#1340: defect: Fix to the UKESM Land-use ancil code (new)](https://code.metoffice.gov.uk/trac/ancil/ticket/1340)
