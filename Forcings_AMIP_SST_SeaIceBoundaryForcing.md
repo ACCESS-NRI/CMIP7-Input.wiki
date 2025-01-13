@@ -26,6 +26,11 @@
 
 ## Related MOSRS projects
 ### CMIP7
+#### CMIP7 forcings and ancillaries
+
+[#2403: enhancement: Creation of historical timeseries for SST/SI for CMIP7 (in_progress)](https://code.metoffice.gov.uk/trac/ancil/ticket/2403)
+
+[#2455: enhancement: Time utility functions for CMIP7 (reviewing)](https://code.metoffice.gov.uk/trac/ancil/ticket/2455)
 
 ### CMIP6
 
