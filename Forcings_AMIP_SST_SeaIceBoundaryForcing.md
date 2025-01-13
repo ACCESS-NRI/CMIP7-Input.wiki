@@ -34,10 +34,16 @@
 
 ### CMIP6
 #### CMIP6 forcings and ancillaries
-[SST and seaice for AMIP experiments](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/ForcingData/SstSeaIce)
+##### [CMIP6 SST and seaice for AMIP experiments](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/ForcingData/SstSeaIce)
 
-[CMIP6 Modelled SST and sea ice forcing datasets from UKESM1 for AerChemMIP atmos-only experiments](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/ForcingData/ModelSstSeaIce)
+[ANCIL Contrib SstSeaIce code](https://code.metoffice.gov.uk/trac/ancil/browser/contrib/branches/dev/jeffknight/r4697_amiplbcs4cmip6/SstSeaIce)
+
+##### [CMIP6 Modelled SST and sea ice forcing datasets from UKESM1 for AerChemMIP atmos-only experiments](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/ForcingData/ModelSstSeaIce)
 
 [#909: task: Generation of modelled SST and SI ancillaries from UKESM1 (closed)](https://code.metoffice.gov.uk/trac/ancil/ticket/909)
+
+[ANCIL Contrib SstSeaIce code](https://code.metoffice.gov.uk/trac/ancil/browser/contrib/branches/dev/Share/r6847_ukesm_amip_ancils/SstSeaIce)
+
+[ANCIL Contrib trunk SstSeaIce code](https://code.metoffice.gov.uk/trac/ancil/browser/contrib/trunk/Apps/SstSeaIce)
 
 #### Related UK CMIP6 experiments
