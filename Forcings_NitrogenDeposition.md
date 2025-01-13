@@ -26,6 +26,9 @@
 
 ## Related MOSRS projects
 ### CMIP7
+#### CMIP7 forcings and ancillaries
+
+[#2223: task: Upgrade CMIP6 Nitrogen Deposition Ancillary Code from Python 2 to Python 3 (assigned)](https://code.metoffice.gov.uk/trac/ancil/ticket/2223)
 
 ### CMIP6
 
