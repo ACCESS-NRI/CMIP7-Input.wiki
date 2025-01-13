@@ -26,6 +26,9 @@
 
 ## Related MOSRS projects
 ### CMIP7
+#### CMIP7 forcings and ancillaries
+
+[#2451: enhancement: Creation of historical population density for CMIP7 (new)](https://code.metoffice.gov.uk/trac/ancil/ticket/2451)
 
 ### CMIP6
 
