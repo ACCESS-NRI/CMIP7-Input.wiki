@@ -28,6 +28,9 @@
 ## Related MOSRS projects
 ### CMIP7
 
+#### CMIP7 forcings and ancillaries
+[#2416: task: Build the CMIP7 version of the greenhouse gas concentration ancillaries (in_progress)](https://code.metoffice.gov.uk/trac/ancil/ticket/2416)
+
 ### CMIP6
 
 
