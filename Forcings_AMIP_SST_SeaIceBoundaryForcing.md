@@ -33,6 +33,11 @@
 [#2455: enhancement: Time utility functions for CMIP7 (reviewing)](https://code.metoffice.gov.uk/trac/ancil/ticket/2455)
 
 ### CMIP6
+#### CMIP6 forcings and ancillaries
+[SST and seaice for AMIP experiments](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/ForcingData/SstSeaIce)
 
+[CMIP6 Modelled SST and sea ice forcing datasets from UKESM1 for AerChemMIP atmos-only experiments](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/ForcingData/ModelSstSeaIce)
+
+[#909: task: Generation of modelled SST and SI ancillaries from UKESM1 (closed)](https://code.metoffice.gov.uk/trac/ancil/ticket/909)
 
 #### Related UK CMIP6 experiments
