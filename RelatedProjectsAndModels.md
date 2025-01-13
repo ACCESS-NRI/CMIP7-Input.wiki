@@ -18,7 +18,7 @@
 
 #### [UK Met Office CMIP7 forcings and ancillaries](UKCMIP7_Inputs)
 
-#### [UK ESM2](https://code.metoffice.gov.uk/trac/UKESM/wiki/Ukesm2plan)
+#### [UK ESM CMIP7 projects](UKCMIP7_ESM2)
 
 ### CMIP6
 
