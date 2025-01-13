@@ -14,9 +14,9 @@
 #### ACCESS-CM2
 
 ## MOSRS projects
-### CMIP7
+### [CMIP7](https://github.com/ACCESS-NRI/CMIP7-Input/wiki/UKCMIP7)
 
-#### [UK ESM CMIP7 Ancillary Working Group](https://code.metoffice.gov.uk/trac/UKESM/wiki/UKESMAncilWG)
+#### [UK Met Office CMIP7 forcings and ancillaries](UKCMIP7_Inputs)
 
 #### [UK ESM2](https://code.metoffice.gov.uk/trac/UKESM/wiki/Ukesm2plan)
 
