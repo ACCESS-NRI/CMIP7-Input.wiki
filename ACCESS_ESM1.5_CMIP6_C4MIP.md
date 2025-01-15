@@ -1,4 +1,4 @@
-# ACCESS ESM1.5 CMIP6 C4MIP
+# ACCESS-ESM1.5 CMIP6 C4MIP configurations and experiments
 ## 1pctCO2-bgc
 
 ## 1pctCO2-rad
