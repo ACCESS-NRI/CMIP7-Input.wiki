@@ -5,8 +5,8 @@
 ### [[UK Met Office CMIP7 projects|UKCMIP7]]
 ## CMIP6
 ### [CMIP6 Endorsed MIPs](https://www.wcrp-climate.org/component/content/article/316-modelling-wgcm-cmip6-endorsed-mips)
-### [[ACCESS CMIP7 projects|ACCESSCMIP6]]
-### [[UK Met Office CMIP7 projects|UKCMIP6]]
+### [[ACCESS CMIP6 projects|ACCESSCMIP6]]
+### [[UK Met Office CMIP6 projects|UKCMIP6]]
 
 ### [AerChemMIP - Aerosols and Chemistry Model Intercomparison Project](https://www.wcrp-climate.org/modelling-wgcm-mip-catalogue/cmip6-endorsed-mips-article/1057-modelling-cmip6-aerchemip)
 #### [UK CMIP6 experiments](https://code.metoffice.gov.uk/trac/ukcmip6/query?group=status&milestone=AerChemMIP)
