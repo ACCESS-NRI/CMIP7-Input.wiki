@@ -57,7 +57,7 @@
 #### [UKESM CMIP6 experiments](https://code.metoffice.gov.uk/trac/ukcmip6/query?milestone=LUMIP&group=status&order=priority)
 
 ### [OMIP - Ocean Model Intercomparison Project](https://www.wcrp-climate.org/modelling-wgcm-mip-catalogue/cmip6-endorsed-mips-article/1063-modelling-cmip6-omip)
-#### [UKESM CMIP6 experiments](https://code.metoffice.gov.uk/trac/ukcmip6/query?milestone=OMIP&group=status&order=priority
+#### [UKESM CMIP6 experiments](https://code.metoffice.gov.uk/trac/ukcmip6/query?milestone=OMIP&group=status&order=priority)
 
 ### [PMIP - Paleoclimate Modeling Intercomparison Project](https://www.wcrp-climate.org/modelling-wgcm-mip-catalogue/cmip6-endorsed-mips-article/1064-modelling-cmip6-pmip)
 #### [ACCESS-ESM1.5 experiments](ACCESS_ESM1.5_CMIP6_PMIP)
