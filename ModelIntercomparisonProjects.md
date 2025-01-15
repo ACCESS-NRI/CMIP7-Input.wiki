@@ -15,14 +15,15 @@
 #### [ACCESS-ESM1.5 experiments](https://github.com/ACCESS-NRI/CMIP7-Input/wiki/ACCESS_ESM1.5_CMIP6_Historical)
 
 ### [AerChemMIP - Aerosols and Chemistry Model Intercomparison Project](https://www.wcrp-climate.org/modelling-wgcm-mip-catalogue/cmip6-endorsed-mips-article/1057-modelling-cmip6-aerchemip)
-#### [UKESM CMIP6 experiments](https://code.metoffice.gov.uk/trac/ukcmip6/query?group=status&milestone=AerChemMIP)
+#### [UKESM CMIP6 experiments](https://code.metoffice.gov.uk/trac/ukcmip6/query?resolution=completed&milestone=AerChemMIP&group=status&order=priority)
 
 ### [C4MIP - Coupled Climate Carbon Cycle Model Intercomparison Project](https://www.wcrp-climate.org/modelling-wgcm-mip-catalogue/cmip6-endorsed-mips-article/1050-modelling-cmip6-c4mip)
 #### [ACCESS-ESM1.5 experiments](ACCESS_ESM1.5_CMIP6_C4MIP)
-#### [UKESM CMIP6 experiments](https://code.metoffice.gov.uk/trac/ukcmip6/query?milestone=C4MIP&group=status&order=priority)
+#### [UKESM CMIP6 experiments](https://code.metoffice.gov.uk/trac/ukcmip6/query?resolution=completed&milestone=C4MIP&group=status&col=id&col=summary&col=resolution&col=owner&col=priority&col=component&col=time&order=priority)
 
 ### [CDRMIP - The Carbon Dioxide Removal Model Intercomparison Project](https://www.wcrp-climate.org/modelling-wgcm-mip-catalogue/cmip6-endorsed-mips-article/1302-modelling-cmip6-cdrrmip)
 #### [ACCESS-ESM1.5 experiments](ACCESS_ESM1.5_CMIP6_CDRMIP)
+#### [UKESM CMIP6 experiments](https://code.metoffice.gov.uk/trac/ukcmip6/query?resolution=completed&milestone=CDRMIP&group=status&col=id&col=summary&col=resolution&col=owner&col=priority&col=component&col=time&order=priority)
 
 ### [DAMIP - Detection and Attribution Model Intercomparison Project](https://www.wcrp-climate.org/modelling-wgcm-mip-catalogue/cmip6-endorsed-mips-article/1062-modelling-cmip6-damip)
 #### [ACCESS-ESM1.5 experiments](ACCESS_ESM1.5_CMIP6_DAMIP)
