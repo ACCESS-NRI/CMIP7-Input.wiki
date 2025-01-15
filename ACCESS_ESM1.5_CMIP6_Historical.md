@@ -1,4 +1,4 @@
-# ACCESS ESM1.5 CMIP6 Historical Simulation
+# ACCESS-ESM1.5 CMIP6 Historical configurations and experiments
 
 ## esm-historical
 
