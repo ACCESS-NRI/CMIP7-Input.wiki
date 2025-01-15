@@ -1,4 +1,4 @@
-# ACCESS ESM1.5 CMIP6 DECK
+# ACCESS-ESM1.5 CMIP6 DECK configurations and experiments
 
 ## 1pctCO2
 ### [accessdev #396: ESM1.5 1pct CO2](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/396)
