@@ -1,6 +1,7 @@
 # Model Intercomparison Projects
 
 ## [CMIP7](https://wcrp-cmip.org/cmip7/)
+### [An evolving Coupled Model Intercomparison Project phase 7 (CMIP7) and Fast Track in support of future climate assessment](https://egusphere.copernicus.org/preprints/2024/egusphere-2024-3874/egusphere-2024-3874.pdf)
 ### [ACCESS CMIP7 projects](ACCESSCMIP7)
 ### [UK Met Office CMIP7 projects](UKCMIP7)
 ## CMIP6
