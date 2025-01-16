@@ -1,17 +1,8 @@
 # Related Projects and Models
 
 ## ACCESS projects and models
-### CMIP7
-
-#### ACCESS-ESM1.6
-
-#### ACCESS-CM3
-
-### CMIP6
-
-#### [ACCESS-ESM1.5](https://github.com/ACCESS-NRI/CMIP7-Input/wiki/ACCESS_ESM1.5)
-
-#### ACCESS-CM2
+### [CMIP7](ACCESS_CMIP7)
+### [CMIP6](ACCESS_CMIP6)
 
 ## MOSRS projects
 ### [CMIP7](https://github.com/ACCESS-NRI/CMIP7-Input/wiki/UKCMIP7)
