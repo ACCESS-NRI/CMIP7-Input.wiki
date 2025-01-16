@@ -1,4 +1,4 @@
-### ACCESS-CM2 CMIP6 Historical configurations and experiments
+# ACCESS-CM2 CMIP6 Historical configurations and experiments
 
 [accessdev #369: CABLE historical suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/369)
 
