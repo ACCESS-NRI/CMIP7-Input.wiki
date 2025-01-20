@@ -10,4 +10,5 @@
 
 ## piControl
 ### [coecms pre-industrial configuration](https://github.com/coecms/access-esm/tree/pre-industrial)
-### [ACCESS-NRI preindustrial+conentrations configuration](https://github.com/ACCESS-NRI/access-esm1.5-configs/tree/release-preindustrial%2Bconcentrations)
+
+### [ACCESS-NRI preindustrial+concentrations configuration](https://github.com/ACCESS-NRI/access-esm1.5-configs/tree/release-preindustrial%2Bconcentrations)
