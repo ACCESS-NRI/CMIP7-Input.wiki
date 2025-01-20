@@ -1,6 +1,6 @@
 # ACCESS-ESM1.5 CMIP6 PMIP configurations and experiments
 ## [Climate-CMS ACCESS-ESM PMIP4 documentation](http://climate-cms.wikis.unsw.edu.au/ACCESS-ESM-PMIP4)
-### This appears to be CMIP5 documentation.
+This appears to be CMIP5 documentation.
 
 ## lig127k - Last Interglacial
 [Original COECMS esm-lig Payu configuration](https://github.com/coecms/esm-lig)
