@@ -8,5 +8,89 @@ ACCESS-ESM1.5 and ACCESS-CM2 differ in many ways that are relevant to input file
 
 See [MOSRS GA ticket #60](https://code.metoffice.gov.uk/trac/GA/ticket/60) and especially [the ticket details](https://code.metoffice.gov.uk/trac/GA/wiki/ticket/60/TicketDetails) and [full ticket details](https://code.metoffice.gov.uk/trac/GA/wiki/ticket/60/TicketDetails60). To allow for the [development of the UKESM model](https://code.metoffice.gov.uk/trac/UKESM/attachment/wiki/Timeline/UKCA_GLOMAP_MODE_development_plan13-14.pdf), between UM vn8.6 and UM vn10.2 the UM aerosol scheme was changed from the [CLASSIC aerosol scheme](https://code.metoffice.gov.uk/doc/um/vn13.7/papers/umdp_020.pdf) to the [GLOMAP-mode UKCA aerosol scheme](https://code.metoffice.gov.uk/doc/um/vn13.7/papers/umdp_084.pdf). This affected many stash codes and ancillary files. Consequently, the aerosol-related ancillary files for ACCESS-ESM1.5 (UM vn7.3) and [ACCESS-CM2 (UM vn10.6, GA7.1)](https://www.publish.csiro.au/ES/pdf/ES19040) for each of the same CMIP6 forcings are completely different.
 
+#### Example:
 
+##### `CMIP6_ANCIL`
+```
+$ pwd
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/timeseries_1850-2014/AerosolChemistryEmissions/v1
+$ for f in *_1849_20*.nc;do echo $f; ncdump -h $f|grep "long_name"|grep -v "time:"; done|more
+BC_biofuel_1849_2015_time_series.nc
+		emissions_BC_biofuel:long_name = "BC biofuel surf emissions" ;
+BC_biomass_high_1849_2015_time_series.nc
+		emissions_BC_biomass_high:long_name = "BC biomass high level emissions" ;
+BC_biomass_low_1849_2015_time_series.nc
+		emissions_BC_biomass_low:long_name = "BC biomass surface emissions" ;
+BC_fossil_1849_2015_time_series.nc
+		emissions_BC_fossil:long_name = "BC fossil fuel surf emissions" ;
+OC_biofuel_1849_2015_time_series.nc
+		emissions_OC_biofuel:long_name = "OC biofuel surf emissions expressed as carbon" ;
+OC_biomass_high_1849_2015_time_series.nc
+		emissions_OC_biomass_high:long_name = "OC biomass high level emissions expressed as carbon" ;
+OC_biomass_low_1849_2015_time_series.nc
+		emissions_OC_biomass_low:long_name = "OC biomass surface emissions expressed as carbon" ;
+OC_fossil_1849_2015_time_series.nc
+		emissions_OC_fossil:long_name = "OC fossil fuel surf emissions expressed as carbon" ;
+SO2_high_1849_2015_time_series.nc
+		emissions_SO2_high_kgSO2:long_name = "SO2 high level emissions" ;
+SO2_low_1849_2015_time_series.nc
+		emissions_SO2_low_kgSO2:long_name = "SO2 low level emissions" ;
+```
+##### ACCESS-ESM1.5
+```
+$ pwd
+/g/data/p66/txz599/data/ancil/CMIP6
+$ for f in *_1849_20*.nc;do echo $f; ncdump -h $f|grep ":long_name.*[A-Z][A-Z].*"; done|more
+BC_hi_1849_2015_ESM1.nc
+		field573:long_name = "FRESH SOOT HI LEV EMISS KG/M2/S" ;
+Bio_1849_2015_ESM1.nc
+		field574:long_name = "FRESH BIOMASS SURF EMISS KG/M2/S" ;
+		field574_1:long_name = "FRESH BIOMASS HI LEV EMISS KG/M2/S" ;
+OCFF_1849_2015_ESM1.nc
+ozone_1849_2015_ESM1.nc
+		o3:long_name = "FIELD60[X=@AVE,GZY=O3[D=1],Y=@FNR]" ;
+scycl_1849_2015_ESM1.nc
+		DMS:long_name = "DIMETHYL SULPHIDE EMISSIONS (ANCIL)" ;
+		NH3:long_name = "AMMONIA GAS  EMISSIONS KG/M2/S" ;
+		SO2_lo:long_name = "SULPHUR DIOXIDE EMISSIONS" ;
+		SO2_hi:long_name = "HIGH LEVEL  SO2 EMISSIONS KG/M2/S" ;
+scycl_1849_2015_ESM1_v4.nc
+		field570:long_name = "DIMETHYL SULPHIDE EMISSIONS (ANCIL)" ;
+		field572:long_name = "AMMONIA GAS  EMISSIONS KG/M2/S" ;
+		field569:long_name = "SULPHUR DIOXIDE EMISSIONS" ;
+		field569_1:long_name = "HIGH LEVEL  SO2 EMISSIONS KG/M2/S" ;
+```
+##### ACCESS-CM2
+```
+$ pwd
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/timeseries_1850-2014/AerosolChemistryEmissions/v1
+$ for f in *85;do echo $f; mule-pumf --headers-only --include-missing --stashmaster 10.6 $f 2>/dev/null| grep " Field " | cut -d'-' -f2- | sort -u; done
+qrclim.biog85
+ CLIM BIOGENIC AEROSOL MMR *
+qrclim.biom85
+ CLIM BIOMASS-BURNING (AGED) MMR *
+ CLIM BIOMASS-BURNING (FRESH) MMR *
+ CLIM BIOMASS-BURNING (IN-CLOUD) MMR *
+qrclim.blck85
+ CLIM BLACK CARBON (AGED) MMR *
+ CLIM BLACK CARBON (FRESH) MMR *
+qrclim.dust85
+ CLIM DUST SIZE DIVISION 1 MMR *
+ CLIM DUST SIZE DIVISION 2 MMR *
+ CLIM DUST SIZE DIVISION 3 MMR *
+ CLIM DUST SIZE DIVISION 4 MMR *
+ CLIM DUST SIZE DIVISION 5 MMR *
+ CLIM DUST SIZE DIVISION 6 MMR *
+qrclim.ocff85
+ CLIM ORG C FOSSIL FUEL (AGED) MMR *
+ CLIM ORG C FOSSIL FUEL (FRESH) MMR *
+ CLIM ORG C FOSSIL FUEL (IN-CLOUD)MMR *
+qrclim.sslt85
+ CLIM SEA SALT (FILM MODE) NPM3 *
+ CLIM SEA SALT (JET MODE) NPM3 *
+qrclim.sulp85
+ CLIM SULPHATE (ACCUMULATION MODE)MMR *
+ CLIM SULPHATE (AITKEN MODE) MMR *
+ CLIM SULPHATE (DISSOLVED) MMR *
+```
 
