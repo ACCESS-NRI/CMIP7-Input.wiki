@@ -12,3 +12,12 @@
 ### [coecms pre-industrial configuration](https://github.com/coecms/access-esm/tree/pre-industrial)
 
 ### [ACCESS-NRI preindustrial+concentrations configuration](https://github.com/ACCESS-NRI/access-esm1.5-configs/tree/release-preindustrial%2Bconcentrations)
+
+### File system locations at NCI
+```
+$ pwd
+/g/data/p66/txz599/ACCESS-ESM1p5/exp
+[pcl851@gadi-login-09 exp]$ ls -lh PI-01/*.init PI-slice-HI-05/*.init
+-rw-r--r-- 1 txz599 p66 51K Nov 13  2019 PI-01/PI-01.init
+-rw-r--r-- 1 txz599 p66 51K Nov 22  2019 PI-slice-HI-05/PI-slice-HI-05.init
+```
