@@ -40,13 +40,14 @@ SO2_low_1849_2015_time_series.nc
 ```
 $ pwd
 /g/data/p66/txz599/data/ancil/CMIP6
-$ for f in *_1849_20*.nc;do echo $f; ncdump -h $f|grep ":long_name.*[A-Z][A-Z].*"; done|more
+$ for f in *_1849_20*.nc;do echo $f; ncdump -h $f|grep ":long_name.*[A-Z][A-Z].*\|Stash code"; done|more
 BC_hi_1849_2015_ESM1.nc
 		field573:long_name = "FRESH SOOT HI LEV EMISS KG/M2/S" ;
 Bio_1849_2015_ESM1.nc
 		field574:long_name = "FRESH BIOMASS SURF EMISS KG/M2/S" ;
 		field574_1:long_name = "FRESH BIOMASS HI LEV EMISS KG/M2/S" ;
 OCFF_1849_2015_ESM1.nc
+		field573:long_name = "Stash code = 135" ;
 ozone_1849_2015_ESM1.nc
 		o3:long_name = "FIELD60[X=@AVE,GZY=O3[D=1],Y=@FNR]" ;
 scycl_1849_2015_ESM1.nc
