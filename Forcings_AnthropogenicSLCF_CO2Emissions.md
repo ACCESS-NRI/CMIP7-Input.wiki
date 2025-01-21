@@ -80,6 +80,8 @@ Note: The file [Co2Emissions/regrid_co2.py](https://code.metoffice.gov.uk/trac/a
 
 #### Aerosol and chemistry emissions
 
+##### [ANCIL ticket #627: Aerosol and aerosol precursor emissions for CMIP6](https://code.metoffice.gov.uk/trac/ancil/ticket/627) 
+
 ##### [ANCIL AerosolChemistryEmissions CMIP6 forcing data](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/ForcingData/AerosolChemistryEmissions)
 
 ##### [ANCIL Contrib AerosolChemistryEmissions CMIP6 script](https://code.metoffice.gov.uk/trac/ancil/browser/contrib/trunk/Projects/CMIP/CMIP6/AerosolChemistryEmissions)
