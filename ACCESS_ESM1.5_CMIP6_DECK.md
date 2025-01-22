@@ -14,10 +14,13 @@
 ### [ACCESS-NRI preindustrial+concentrations configuration](https://github.com/ACCESS-NRI/access-esm1.5-configs/tree/release-preindustrial%2Bconcentrations)
 
 ### File system locations at NCI
+#### Configurations and experiments
+* Directory `/g/data/p66/txz599/ACCESS-ESM1p5/exp/PI-01`
+* Script file `PI-01.init`
 ```
-$ pwd
-/g/data/p66/txz599/ACCESS-ESM1p5/exp
-[pcl851@gadi-login-09 exp]$ ls -lh PI-01/*.init PI-slice-HI-05/*.init
+$ ls -lh PI-01/*.init
 -rw-r--r-- 1 txz599 p66 51K Nov 13  2019 PI-01/PI-01.init
--rw-r--r-- 1 txz599 p66 51K Nov 22  2019 PI-slice-HI-05/PI-slice-HI-05.init
 ```
+#### Outputs
+* Directory `/g/data/fs38/publications/CMIP6/CMIP/CSIRO/ACCESS-ESM1-5/piControl`
+* 151 NetCDF files `r1i1p1f1/*mon/*/gn/files/d20191112/*gn_010101-060012.nc`
