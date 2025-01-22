@@ -4,4 +4,4 @@
 
 ## [UK CMIP6](https://code.metoffice.gov.uk/trac/ukcmip6)
 
-## [UK ESM](UKESM)
+## [UKESM CMIP6 projects](UKCMIP6_UKESM1)
