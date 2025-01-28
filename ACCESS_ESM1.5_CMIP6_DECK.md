@@ -22,8 +22,17 @@ $ ls -lh PI-01/*.init
 -rw-r--r-- 1 txz599 p66 51K Nov 13  2019 PI-01/PI-01.init
 ```
 #### Inputs
-* Directory `/g/data1a/p66/txz599/data/ancil/CMIP6`
-
+* Ancil directory `/g/data1a/p66/txz599/data/ancil/CMIP6`
+* Ancil files:
+```
+$ grep 1850_ESM1 *.init
+  OZONE_AFILE=ozone_1850_ESM1.anc
+  SULP_AFILE=scycl_1850_ESM1_v4.anc
+  SOOT_AFILE=BC_hi_1850_ESM1.anc
+  BIO_AFILE=Bio_1850_ESM1.anc
+  OCFF_AFILE=OCFF_1850_ESM1.anc
+NDEPFIL= 'NDEPFIL  : /g/data1a/p66/txz599/data/ancil/CMIP6/Ndep_1850_ESM1.anc',
+```
 #### Outputs
 * Directory `/g/data/fs38/publications/CMIP6/CMIP/CSIRO/ACCESS-ESM1-5/piControl`
 * 151 NetCDF files `r1i1p1f1/*mon/*/gn/files/d20191112/*gn_010101-060012.nc`
