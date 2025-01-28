@@ -13,7 +13,7 @@
 
 ### [ACCESS-NRI preindustrial+concentrations configuration](https://github.com/ACCESS-NRI/access-esm1.5-configs/tree/release-preindustrial%2Bconcentrations)
 
-### File system locations at NCI
+### ACCESS-ESM1.5 CMIP6 file system locations at NCI
 #### Configurations and experiments
 * Directory `/g/data/p66/txz599/ACCESS-ESM1p5/exp/PI-01`
 * Script file `PI-01.init`
