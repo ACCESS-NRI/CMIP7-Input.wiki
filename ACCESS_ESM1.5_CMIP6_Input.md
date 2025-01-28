@@ -1,6 +1,6 @@
 # ACCESS-ESM1.5 input from CMIP6 forcings
 
-## ACCESS-ESM1.6 CMIP6 ancillary directories at NCI
+## ACCESS-ESM1.5 CMIP6 ancillary directories at NCI
 ```
 /g/data/p66/txz599/data/ancil/CMIP6
 ```
