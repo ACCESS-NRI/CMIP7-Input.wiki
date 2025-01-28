@@ -12,7 +12,7 @@ $ ls -lh PI-1pct-01/PI-1pct-01.init
 ```
 #### Inputs
 * Ancil directory `/g/data1a/p66/txz599/data/ancil/CMIP6`
-* Ancil files:
+* Ancil files -- the file used depends on year:
 ```
 $ grep '^  [A-Z].*AFILE=' PI-1pct-01/PI-1pct-01.init
   OZONE_AFILE=ozone_1850_ESM1.anc
