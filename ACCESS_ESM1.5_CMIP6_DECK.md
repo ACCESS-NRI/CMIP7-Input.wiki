@@ -21,6 +21,9 @@
 $ ls -lh PI-01/*.init
 -rw-r--r-- 1 txz599 p66 51K Nov 13  2019 PI-01/PI-01.init
 ```
+#### Inputs
+* Directory `/g/data1a/p66/txz599/data/ancil/CMIP6`
+
 #### Outputs
 * Directory `/g/data/fs38/publications/CMIP6/CMIP/CSIRO/ACCESS-ESM1-5/piControl`
 * 151 NetCDF files `r1i1p1f1/*mon/*/gn/files/d20191112/*gn_010101-060012.nc`
