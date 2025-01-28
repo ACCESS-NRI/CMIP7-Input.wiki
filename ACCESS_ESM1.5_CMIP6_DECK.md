@@ -25,7 +25,7 @@ $ ls -lh PI-01/*.init
 * Ancil directory `/g/data1a/p66/txz599/data/ancil/CMIP6`
 * Ancil files:
 ```
-$ grep 1850_ESM1 *.init
+$ grep 1850_ESM1 PI-01/*.init
   OZONE_AFILE=ozone_1850_ESM1.anc
   SULP_AFILE=scycl_1850_ESM1_v4.anc
   SOOT_AFILE=BC_hi_1850_ESM1.anc
