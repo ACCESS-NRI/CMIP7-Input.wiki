@@ -15,12 +15,60 @@
 
 #### ACCESS-CM2
 
-## Related NCI file system locations
+## Related file system locations
 ### CMIP6
 
 #### Forcings
+##### AerosolChemistryEmissions
 
-
+Forcing files corresponding to CMIP6 Input4MIPS files are on Jasmin at
+```
+/gws/nopw/j04/cmip6_prep_vol1/cmip6_ancils/data/raw_sources/AerosolChemistryEmissions/1750_2014/2017_05-18
+```
+Example:
+```
+$ pushd /gws/nopw/j04/cmip6_prep_vol1/cmip6_ancils/data/raw_sources/AerosolChemistryEmissions/1750_2014/2017_05-18;ls *_175001-*.nc
+/gws/nopw/j04/cmip6_prep_vol1/cmip6_ancils/data/raw_sources/AerosolChemistryEmissions/1750_2014/2017_05-18 ~
+BC-em-AIR-anthro_input4MIPs_emissions_CMIP_CEDS-2017-08-30_gn_175001-179912.nc
+BC-em-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+CO2-em-AIR-anthro_input4MIPs_emissions_CMIP_CEDS-2017-08-30_gn_175001-179912.nc
+CO2-em-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+CO-em-AIR-anthro_input4MIPs_emissions_CMIP_CEDS-2017-08-30_gn_175001-179912.nc
+CO-em-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+NH3-em-AIR-anthro_input4MIPs_emissions_CMIP_CEDS-2017-08-30_gn_175001-179912.nc
+NH3-em-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+NMVOC-em-AIR-anthro_input4MIPs_emissions_CMIP_CEDS-2017-08-30_gn_175001-179912.nc
+NMVOC-em-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+NOx-em-AIR-anthro_input4MIPs_emissions_CMIP_CEDS-2017-08-30_gn_175001-179912.nc
+NOx-em-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+OC-em-AIR-anthro_input4MIPs_emissions_CMIP_CEDS-2017-08-30_gn_175001-179912.nc
+OC-em-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+SO2-em-AIR-anthro_input4MIPs_emissions_CMIP_CEDS-2017-08-30_gn_175001-179912.nc
+SO2-em-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+VOC01-alcohols-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC02-ethane-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC03-propane-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC04-butanes-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC05-pentanes-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC06-hexanes-pl-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC07-ethene-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC08-propene-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC09-ethyne-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC12-other-alke-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC13-benzene-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC14-toluene-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC15-xylene-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC16-trimethylb-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC17-other-arom-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC18-esters-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC19-ethers-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC20-chlorinate-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC21-methanal-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC22-other-alka-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC23-ketones-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC24-acids-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+VOC25-other-voc-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+```
 #### Ancillaries
 ##### AerosolChemistryEmissions
 
