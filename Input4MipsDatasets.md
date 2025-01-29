@@ -1,7 +1,5 @@
 # Forcings and inputs corresponding to input4MIPS datasets
 
-## CMIP6 forcing datasets
-### [CMIP6 Forcing Datasets Summary](https://docs.google.com/document/d/1pU9IiJvPJwRvIgVaSDdJ4O0Jeorv_2ekEtted34K9cA/edit?tab=t.0#heading=h.kbcgohrf04fo) 
 ## input4MIPS top level documentation
 
 ### [input4MIPS Controlled Vocabularies](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/)
@@ -9,6 +7,9 @@
 #### [input4MIPS Controlled Vocabularies - dataset overviews](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/dataset-overviews/)
 
 #### [input4MIPs CMIP6Plus delivery summary: v6.6.4a1](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/database-views/input4MIPs_delivery-summary_CMIP6Plus.html)
+
+## CMIP6 forcing datasets
+### [CMIP6 Forcing Datasets Summary](https://docs.google.com/document/d/1pU9IiJvPJwRvIgVaSDdJ4O0Jeorv_2ekEtted34K9cA/edit?tab=t.0#heading=h.kbcgohrf04fo) 
 
 ## Forcing and input documentation organized by dataset
 
