@@ -6,6 +6,7 @@
 
 ## Rose/Cylc suites for producing CMIP6 ancillaries from forcings
 ### [Suite instructions](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/Jasmin/RoseSuite)
+#### [Using the suite to create new emissions](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/Jasmin/RoseSuite/ConfiguringSuite)
 ### [u-aj635 branches](https://code.metoffice.gov.uk/trac/roses-u/browser/a/j/6/3/5?order=name)
 ### [u-aj635 copies](https://code.metoffice.gov.uk/trac/roses-u/search?q=copy+of+u-aj635)
 ### MOSRS ANCIL Trac tickets concerning u-aj635
@@ -27,7 +28,7 @@
 * [ANCIL #1432 in_progress defect: First attempts to use ancil code](https://code.metoffice.gov.uk/trac/ancil/ticket/1432)
 * [ANCIL #1544 new documentation: Producing new/custom UM emissions ancillaries using the CMIP6 processing code](https://code.metoffice.gov.uk/trac/ancil/ticket/1544)
 
-   This introduces [u-cm116](https://code.metoffice.gov.uk/trac/roses-u/search?changeset=on&q=u-cm116).
+   This ticket introduced [u-cm116](https://code.metoffice.gov.uk/trac/roses-u/search?changeset=on&q=u-cm116), and produced the following documentation: [Using the suite to create new emissions](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/Jasmin/RoseSuite/ConfiguringSuite).
 
 ## Other MOSRS ANCIL Trac tickets related to CMIP6
 ### [ANCIL CMIP6 forcing tickets: closed fixed](https://code.metoffice.gov.uk/trac/ancil/query?status=closed&resolution=fixed&milestone=CMIP6+forcing+data&group=component&max=200&col=id&col=summary&col=owner&col=type&col=priority&col=component&col=resolution&order=priority)
