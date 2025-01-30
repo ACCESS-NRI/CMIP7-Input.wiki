@@ -23,7 +23,7 @@
 * [ANCIL #1138 closed defect (abandoned): Code updates for scenario extensions](https://code.metoffice.gov.uk/trac/ancil/ticket/1138)
 * [ANCIL #1148 closed task (fixed): Historical anthropogenic methane emissions for CMIP6](https://code.metoffice.gov.uk/trac/ancil/ticket/1148)
 * [ANCIL #1290 closed task (abandoned): Produce COVID-19 lockdown and recovery forcing data for climate simulations](https://code.metoffice.gov.uk/trac/ancil/ticket/1290)
-* [ANCIL 1340 new defect: Fix to the UKESM Land-use ancil code](https://code.metoffice.gov.uk/trac/ancil/ticket/1340)
+* [ANCIL #1340 new defect: Fix to the UKESM Land-use ancil code](https://code.metoffice.gov.uk/trac/ancil/ticket/1340)
 * [ANCIL #1432 in_progress defect: First attempts to use ancil code](https://code.metoffice.gov.uk/trac/ancil/ticket/1432)
 * [ANCIL #1544 new documentation: Producing new/custom UM emissions ancillaries using the CMIP6 processing code](https://code.metoffice.gov.uk/trac/ancil/ticket/1544)
 
