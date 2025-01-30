@@ -16,12 +16,20 @@
 
 #### ACCESS-CM2
 
-## Related file system locations
+## Related input4MIPS and file system locations
+### CMIP7
+#### Forcings
+##### input4MIPS query
+As at 2025-01-30:
+
+[(source_id = CEDS-CMIP-2024-10-21 OR CEDS-CMIP-2024-10-21-supplemental OR CEDS-CMIP-2024-11-25)](https://aims2.llnl.gov/search?project=input4MIPs&versionType=all&activeFacets=%7B%22source_id%22%3A%5B%22CEDS-CMIP-2024-10-21%22%2C%22CEDS-CMIP-2024-10-21-supplemental%22%2C%22CEDS-CMIP-2024-11-25%22%5D%7D)
+
 ### CMIP6
 
 #### Forcings
+##### input4MIPS query
+[(source_id = CEDS-2017-05-18 OR CEDS-2017-05-18-supplemental-data OR CEDS-2017-08-30)](https://aims2.llnl.gov/search?project=input4MIPs&versionType=all&activeFacets=%7B%22source_id%22%3A%5B%22CEDS-2017-05-18%22%2C%22CEDS-2017-05-18-supplemental-data%22%2C%22CEDS-2017-08-30%22%5D%7D)
 ##### AerosolChemistryEmissions
-
 Forcing files corresponding to CMIP6 Input4MIPS files are on Jasmin at
 ```
 /gws/nopw/j04/cmip6_prep_vol1/cmip6_ancils/data/raw_sources/AerosolChemistryEmissions/1750_2014/2017_05-18
