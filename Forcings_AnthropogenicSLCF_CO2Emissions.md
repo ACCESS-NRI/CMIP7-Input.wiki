@@ -11,10 +11,10 @@
 
 ### CMIP6
 
-#### [ACCESS-ESM1.5](https://github.com/ACCESS-NRI/CMIP7-Input/wiki/ACCESS_ESM1.5)
+#### [ACCESS-ESM1.5](ACCESS_ESM1.5)
 ##### [ACCESS-ESM1.5 input from CMIP6 forcings](ACCESS_ESM1.5_CMIP6_Input)
 
-#### ACCESS-CM2
+#### [ACCESS-CM2](ACCESS_CM2)
 
 ## Related input4MIPS and file system locations
 ### CMIP7
