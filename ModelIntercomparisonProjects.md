@@ -7,6 +7,7 @@
 ## CMIP6
 ### [Overview of the Coupled Model Intercomparison Project Phase 6 (CMIP6) experimental design and organization](https://gmd.copernicus.org/articles/9/1937/2016/)
 ### [CMIP6 Endorsed MIPs](https://www.wcrp-climate.org/component/content/article/316-modelling-wgcm-cmip6-endorsed-mips)
+### [CMIP6 MIPs vs CMIP6 forcings](CMIP6_MIPs_Forcings)
 ### [ACCESS CMIP6 projects](ACCESSCMIP6)
 ### [UK Met Office CMIP6 projects](UKCMIP6)
 
