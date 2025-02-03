@@ -28,7 +28,7 @@
 
 ## Forcings vs UK projects
 
-| [CMIP7](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/database-views/input4MIPs_delivery-summary_CMIP6Plus.html) | [UKESM2](https://code.metoffice.gov.uk/trac/UKESM/wiki/UKESMAncilWG) | [CMIP6](https://docs.google.com/document/d/1pU9IiJvPJwRvIgVaSDdJ4O0Jeorv_2ekEtted34K9cA/edit?tab=t.0#heading=h.kbcgohrf04fo)  | [UKCMIP6](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/ForcingData) |
+| [CMIP7 forcings](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/database-views/input4MIPs_delivery-summary_CMIP6Plus.html) | [UKESM2](https://code.metoffice.gov.uk/trac/UKESM/wiki/UKESMAncilWG) | [CMIP6 forcings](https://docs.google.com/document/d/1pU9IiJvPJwRvIgVaSDdJ4O0Jeorv_2ekEtted34K9cA/edit?tab=t.0#heading=h.kbcgohrf04fo)  | [UKCMIP6](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/ForcingData) |
 | ----- | ------ | ----- | ------- |
 | [Anthropogenic short-lived climate forcer (SLCF) and CO2 emissions](Forcings_AnthropogenicSLCF_CO2Emissions) | | Anthropogenic SLCF (Short Lived Climate Forcing), CO2, and CH4 Emissions | [Aerosol & chemistry emissions](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/ForcingData/AerosolChemistryEmissions); [CO2 emissions](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/ForcingData/Co2Emissions) |
 | [Open biomass burning emissions](Forcings_OpenBiomassBurningEmissions) | | Open Biomass Burning Emissions | [Aerosol & chemistry emissions](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/ForcingData/AerosolChemistryEmissions) |
