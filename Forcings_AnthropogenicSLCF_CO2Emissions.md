@@ -16,7 +16,7 @@
 
 #### [ACCESS-CM2](ACCESS_CM2)
 
-## Related input4MIPS and file system locations
+## Related input4MIPS queries and file system locations
 ### CMIP7
 #### Forcings
 ##### input4MIPS query
