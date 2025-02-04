@@ -61,6 +61,20 @@ scycl_1849_2015_ESM1_v4.nc
 		field569:long_name = "SULPHUR DIOXIDE EMISSIONS" ;
 		field569_1:long_name = "HIGH LEVEL  SO2 EMISSIONS KG/M2/S" ;
 ```
+STASH codes corresponding to the Long Names above:
+
+| File | Long Name | [STASH code](https://reference.metoffice.gov.uk/um/_stash) |
+| ---- | --------- | ---------- |
+| BC_hi_1849_2015_ESM1.nc | "FRESH SOOT HI LEV EMISS KG/M2/S" | [m01s00i129](https://reference.metoffice.gov.uk/um/stash/_m01s00i129) |
+| Bio_1849_2015_ESM1.nc | "FRESH BIOMASS SURF EMISS KG/M2/S" | [m01s00i130](https://reference.metoffice.gov.uk/um/stash/_m01s00i130) |
+| | "FRESH BIOMASS HI LEV EMISS KG/M2/S" | [m01s00i131](https://reference.metoffice.gov.uk/um/stash/_m01s00i131) |
+| OCFF_1849_2015_ESM1.nc | "Stash code = 135" ("FRESH OCFF HI LEV EMISS KG/M2/S" ?) | [m01s00i135](https://reference.metoffice.gov.uk/um/stash/_m01s00i135) ? |
+| ozone_1849_2015_ESM1.nc | "FIELD60[X=@AVE,GZY=O3[D=1],Y=@FNR]" ("OZONE **" ?) | [m01s00i060](https://reference.metoffice.gov.uk/um/stash/_m01s00i060) ? |
+| scycl_1849_2015_ESM1.nc | "DIMETHYL SULPHIDE EMISSIONS (ANCIL)" | [m01s00i059](https://reference.metoffice.gov.uk/um/stash/_m01s00i059) |
+| |"AMMONIA GAS  EMISSIONS KG/M2/S" | [m01s00i127](https://reference.metoffice.gov.uk/um/stash/_m01s00i127) |
+| | "SULPHUR DIOXIDE EMISSIONS" | [m01s00i058](https://reference.metoffice.gov.uk/um/stash/_m01s00i058) |
+| | "HIGH LEVEL  SO2 EMISSIONS KG/M2/S" | [m01s00i126](https://reference.metoffice.gov.uk/um/stash/_m01s00i126) |
+
 ##### ACCESS-CM2
 ```
 $ pwd
@@ -94,4 +108,10 @@ qrclim.sulp85
  CLIM SULPHATE (AITKEN MODE) MMR *
  CLIM SULPHATE (DISSOLVED) MMR *
 ```
+##### The CLASSIC Aerosol Scheme
 
+[UMDP 020](https://code.metoffice.gov.uk/doc/um/vn13.7/papers/umdp_020.pdf) Table 2 defines STASH codes in section 31 for Local Boundary Conditions corresponding to the CLASSIC tracers. These correspond to the [publicly listed STASH codes](https://reference.metoffice.gov.uk/um/_stash).
+
+[Iris](https://github.com/SciTools/iris) includes these STASH codes in the [`STASH_TRANS` dictionary](https://github.com/SciTools/iris/blob/main/lib/iris/fileformats/_ff_cross_references.py#L16) but not in the [`STASH_TO_CF` dictionary](https://github.com/SciTools/iris/blob/main/lib/iris/fileformats/um_cf_map.py#L80).
+
+None of these STASH codes correspond to either the ESM1.5 or the CM2 codes listed here.
