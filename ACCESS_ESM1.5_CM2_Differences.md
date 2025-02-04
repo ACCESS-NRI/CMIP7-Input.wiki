@@ -40,40 +40,40 @@ SO2_low_1849_2015_time_series.nc
 ```
 $ pwd
 /g/data/p66/txz599/data/ancil/CMIP6
-$ for f in *_1849_20*.nc;do echo $f; ncdump -h $f|grep ":long_name.*[A-Z][A-Z].*\|Stash code"; done|more
-BC_hi_1849_2015_ESM1.nc
-		field573:long_name = "FRESH SOOT HI LEV EMISS KG/M2/S" ;
-Bio_1849_2015_ESM1.nc
-		field574:long_name = "FRESH BIOMASS SURF EMISS KG/M2/S" ;
-		field574_1:long_name = "FRESH BIOMASS HI LEV EMISS KG/M2/S" ;
-OCFF_1849_2015_ESM1.nc
-		field573:long_name = "Stash code = 135" ;
-ozone_1849_2015_ESM1.nc
-		o3:long_name = "FIELD60[X=@AVE,GZY=O3[D=1],Y=@FNR]" ;
-scycl_1849_2015_ESM1.nc
-		DMS:long_name = "DIMETHYL SULPHIDE EMISSIONS (ANCIL)" ;
-		NH3:long_name = "AMMONIA GAS  EMISSIONS KG/M2/S" ;
-		SO2_lo:long_name = "SULPHUR DIOXIDE EMISSIONS" ;
-		SO2_hi:long_name = "HIGH LEVEL  SO2 EMISSIONS KG/M2/S" ;
-scycl_1849_2015_ESM1_v4.nc
-		field570:long_name = "DIMETHYL SULPHIDE EMISSIONS (ANCIL)" ;
-		field572:long_name = "AMMONIA GAS  EMISSIONS KG/M2/S" ;
-		field569:long_name = "SULPHUR DIOXIDE EMISSIONS" ;
-		field569_1:long_name = "HIGH LEVEL  SO2 EMISSIONS KG/M2/S" ;
+$ ls *_1849_20*.anc
+BC_hi_1849_2015_ESM1.anc  Bio_1849_2015_ESM1.anc  Bio_1849_2015_fasullo.anc  Ndep_1849_2015.anc  OCFF_1849_2015_ESM1.anc  ozone_1849_2015_ESM1.anc  scycl_1849_2015_ESM1_v4.anc
+[pcl851@gadi-login-08 CMIP6]$ for f in $(ls *_1849_20*.anc|grep -v Ndep); do echo $f; mule-pumf --components lookup --stashmaster 7.3 $f 2>/dev/null| grep Field | cut -d'-' -f2 | sort -u; done | more
+BC_hi_1849_2015_ESM1.anc
+ FRESH SOOT HI LEV EMISS KG/M2/S *
+Bio_1849_2015_ESM1.anc
+ FRESH BIOMASS HI LEV EMISS KG/M2/S *
+ FRESH BIOMASS SURF EMISS KG/M2/S *
+Bio_1849_2015_fasullo.anc
+ FRESH BIOMASS HI LEV EMISS KG/M2/S *
+ FRESH BIOMASS SURF EMISS KG/M2/S *
+OCFF_1849_2015_ESM1.anc
+ FRESH OCFF HI LEV EMISS KG/M2/S *
+ozone_1849_2015_ESM1.anc
+ OZONE                             ** *
+scycl_1849_2015_ESM1_v4.anc
+ AMMONIA GAS  EMISSIONS KG/M2/S *
+ DIMETHYL SULPHIDE EMISSIONS (ANCIL) *
+ HIGH LEVEL  SO2 EMISSIONS KG/M2/S *
+ SULPHUR DIOXIDE EMISSIONS *
 ```
-STASH codes corresponding to the Long Names above:
+STASH codes corresponding to the Fields above:
 
-| File | Long Name | [STASH code](https://reference.metoffice.gov.uk/um/_stash) |
-| ---- | --------- | ---------------------------------------------------------- |
-| BC_hi_1849_2015_ESM1.nc | "FRESH SOOT HI LEV EMISS KG/M2/S" | [m01s00i129](https://reference.metoffice.gov.uk/um/stash/_m01s00i129) |
-| Bio_1849_2015_ESM1.nc | "FRESH BIOMASS SURF EMISS KG/M2/S" | [m01s00i130](https://reference.metoffice.gov.uk/um/stash/_m01s00i130) |
-|                       | "FRESH BIOMASS HI LEV EMISS KG/M2/S" | [m01s00i131](https://reference.metoffice.gov.uk/um/stash/_m01s00i131) |
-| OCFF_1849_2015_ESM1.nc | "Stash code = 135" ("FRESH OCFF HI LEV EMISS KG/M2/S" ?) | [m01s00i135](https://reference.metoffice.gov.uk/um/stash/_m01s00i135) ? |
-| ozone_1849_2015_ESM1.nc | "FIELD60[X=@AVE,GZY=O3[D=1],Y=@FNR]" ("OZONE **" ?) | [m01s00i060](https://reference.metoffice.gov.uk/um/stash/_m01s00i060) ? |
-| scycl_1849_2015_ESM1.nc | "DIMETHYL SULPHIDE EMISSIONS (ANCIL)" | [m01s00i059](https://reference.metoffice.gov.uk/um/stash/_m01s00i059) |
-|                         |"AMMONIA GAS  EMISSIONS KG/M2/S" | [m01s00i127](https://reference.metoffice.gov.uk/um/stash/_m01s00i127) |
-|                         | "SULPHUR DIOXIDE EMISSIONS" | [m01s00i058](https://reference.metoffice.gov.uk/um/stash/_m01s00i058) |
-|                         | "HIGH LEVEL  SO2 EMISSIONS KG/M2/S" | [m01s00i126](https://reference.metoffice.gov.uk/um/stash/_m01s00i126) |
+| File | Field | [STASH code](https://reference.metoffice.gov.uk/um/_stash) |
+| ---- | ----- | ---------------------------------------------------------- |
+| BC_hi_1849_2015_ESM1.anc | "FRESH SOOT HI LEV EMISS KG/M2/S" | [m01s00i129](https://reference.metoffice.gov.uk/um/stash/_m01s00i129) |
+| Bio_1849_2015_ESM1.anc | "FRESH BIOMASS SURF EMISS KG/M2/S" | [m01s00i130](https://reference.metoffice.gov.uk/um/stash/_m01s00i130) |
+|                        | "FRESH BIOMASS HI LEV EMISS KG/M2/S" | [m01s00i131](https://reference.metoffice.gov.uk/um/stash/_m01s00i131) |
+| OCFF_1849_2015_ESM1.anc | "FRESH OCFF HI LEV EMISS KG/M2/S" | [m01s00i135](https://reference.metoffice.gov.uk/um/stash/_m01s00i135) |
+| ozone_1849_2015_ESM1.anc | "OZONE **" | [m01s00i060](https://reference.metoffice.gov.uk/um/stash/_m01s00i060) |
+| scycl_1849_2015_ESM1.anc | "DIMETHYL SULPHIDE EMISSIONS (ANCIL)" | [m01s00i059](https://reference.metoffice.gov.uk/um/stash/_m01s00i059) |
+|                          |"AMMONIA GAS  EMISSIONS KG/M2/S" | [m01s00i127](https://reference.metoffice.gov.uk/um/stash/_m01s00i127) |
+|                          | "SULPHUR DIOXIDE EMISSIONS" | [m01s00i058](https://reference.metoffice.gov.uk/um/stash/_m01s00i058) |
+|                          | "HIGH LEVEL  SO2 EMISSIONS KG/M2/S" | [m01s00i126](https://reference.metoffice.gov.uk/um/stash/_m01s00i126) |
 
 ##### ACCESS-CM2
 ```
@@ -108,10 +108,10 @@ qrclim.sulp85
  CLIM SULPHATE (AITKEN MODE) MMR *
  CLIM SULPHATE (DISSOLVED) MMR *
 ```
-STASH codes corresponding to the Long Names above:
+STASH codes corresponding to the Fields above:
 
-| File | Long Name | [STASH code](https://reference.metoffice.gov.uk/um/_stash) |
-| ---- | --------- | ---------------------------------------------------------- |
+| File | Field | [STASH code](https://reference.metoffice.gov.uk/um/_stash) |
+| ---- | ----- | ---------------------------------------------------------- |
 | qrclim.biog85 | CLIM BIOGENIC AEROSOL MMR | [m01s00i351](https://reference.metoffice.gov.uk/um/stash/_m01s00i351) |
 | qrclim.biom85 | CLIM BIOMASS-BURNING (AGED) MMR | [m01s00i353](https://reference.metoffice.gov.uk/um/stash/_m01s00i353) |
 |               | CLIM BIOMASS-BURNING (FRESH) MMR | [m01s00i352](https://reference.metoffice.gov.uk/um/stash/_m01s00i352) |
