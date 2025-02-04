@@ -110,6 +110,7 @@ qrclim.sulp85
 ```
 ##### The CLASSIC Aerosol Scheme
 
+###### Lateral Boundary Conditions (not relevant for global models?)
 [UMDP 020](https://code.metoffice.gov.uk/doc/um/vn13.7/papers/umdp_020.pdf) Table 2 defines STASH codes in section 31 for Lateral Boundary Conditions corresponding to the CLASSIC tracers. These correspond to the [publicly listed STASH codes](https://reference.metoffice.gov.uk/um/_stash).
 
 [Iris](https://github.com/SciTools/iris) includes these STASH codes in the [`STASH_TRANS` dictionary](https://github.com/SciTools/iris/blob/main/lib/iris/fileformats/_ff_cross_references.py#L16) but not in the [`STASH_TO_CF` dictionary](https://github.com/SciTools/iris/blob/main/lib/iris/fileformats/um_cf_map.py#L80).
