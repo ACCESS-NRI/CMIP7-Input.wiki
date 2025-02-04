@@ -64,16 +64,16 @@ scycl_1849_2015_ESM1_v4.nc
 STASH codes corresponding to the Long Names above:
 
 | File | Long Name | [STASH code](https://reference.metoffice.gov.uk/um/_stash) |
-| ---- | --------- | ---------- |
+| ---- | --------- | ---------------------------------------------------------- |
 | BC_hi_1849_2015_ESM1.nc | "FRESH SOOT HI LEV EMISS KG/M2/S" | [m01s00i129](https://reference.metoffice.gov.uk/um/stash/_m01s00i129) |
 | Bio_1849_2015_ESM1.nc | "FRESH BIOMASS SURF EMISS KG/M2/S" | [m01s00i130](https://reference.metoffice.gov.uk/um/stash/_m01s00i130) |
-| | "FRESH BIOMASS HI LEV EMISS KG/M2/S" | [m01s00i131](https://reference.metoffice.gov.uk/um/stash/_m01s00i131) |
+|                       | "FRESH BIOMASS HI LEV EMISS KG/M2/S" | [m01s00i131](https://reference.metoffice.gov.uk/um/stash/_m01s00i131) |
 | OCFF_1849_2015_ESM1.nc | "Stash code = 135" ("FRESH OCFF HI LEV EMISS KG/M2/S" ?) | [m01s00i135](https://reference.metoffice.gov.uk/um/stash/_m01s00i135) ? |
 | ozone_1849_2015_ESM1.nc | "FIELD60[X=@AVE,GZY=O3[D=1],Y=@FNR]" ("OZONE **" ?) | [m01s00i060](https://reference.metoffice.gov.uk/um/stash/_m01s00i060) ? |
 | scycl_1849_2015_ESM1.nc | "DIMETHYL SULPHIDE EMISSIONS (ANCIL)" | [m01s00i059](https://reference.metoffice.gov.uk/um/stash/_m01s00i059) |
-| |"AMMONIA GAS  EMISSIONS KG/M2/S" | [m01s00i127](https://reference.metoffice.gov.uk/um/stash/_m01s00i127) |
-| | "SULPHUR DIOXIDE EMISSIONS" | [m01s00i058](https://reference.metoffice.gov.uk/um/stash/_m01s00i058) |
-| | "HIGH LEVEL  SO2 EMISSIONS KG/M2/S" | [m01s00i126](https://reference.metoffice.gov.uk/um/stash/_m01s00i126) |
+|                         |"AMMONIA GAS  EMISSIONS KG/M2/S" | [m01s00i127](https://reference.metoffice.gov.uk/um/stash/_m01s00i127) |
+|                         | "SULPHUR DIOXIDE EMISSIONS" | [m01s00i058](https://reference.metoffice.gov.uk/um/stash/_m01s00i058) |
+|                         | "HIGH LEVEL  SO2 EMISSIONS KG/M2/S" | [m01s00i126](https://reference.metoffice.gov.uk/um/stash/_m01s00i126) |
 
 ##### ACCESS-CM2
 ```
@@ -108,6 +108,33 @@ qrclim.sulp85
  CLIM SULPHATE (AITKEN MODE) MMR *
  CLIM SULPHATE (DISSOLVED) MMR *
 ```
+STASH codes corresponding to the Long Names above:
+
+| File | Long Name | [STASH code](https://reference.metoffice.gov.uk/um/_stash) |
+| ---- | --------- | ---------------------------------------------------------- |
+| qrclim.biog85 | CLIM BIOGENIC AEROSOL MMR | [m01s00i351](https://reference.metoffice.gov.uk/um/stash/_m01s00i351) |
+| qrclim.biom85 | CLIM BIOMASS-BURNING (AGED) MMR | [m01s00i353](https://reference.metoffice.gov.uk/um/stash/_m01s00i353) |
+|               | CLIM BIOMASS-BURNING (FRESH) MMR | [m01s00i352](https://reference.metoffice.gov.uk/um/stash/_m01s00i352) |
+|               | CLIM BIOMASS-BURNING (IN-CLOUD) MMR | [m01s00i354](https://reference.metoffice.gov.uk/um/stash/_m01s00i354) |
+| qrclim.blck85 | CLIM BLACK CARBON (AGED) MMR | [m01s00i356](https://reference.metoffice.gov.uk/um/stash/_m01s00i356) |
+|               | CLIM BLACK CARBON (FRESH) MMR | [m01s00i355](https://reference.metoffice.gov.uk/um/stash/_m01s00i355) |
+| qrclim.dust85 | CLIM DUST SIZE DIVISION 1 MMR | [m01s00i362](https://reference.metoffice.gov.uk/um/stash/_m01s00i362) |
+|               | CLIM DUST SIZE DIVISION 2 MMR | [m01s00i363](https://reference.metoffice.gov.uk/um/stash/_m01s00i363) |
+|               | CLIM DUST SIZE DIVISION 3 MMR | [m01s00i364](https://reference.metoffice.gov.uk/um/stash/_m01s00i364) |
+|               | CLIM DUST SIZE DIVISION 4 MMR | [m01s00i365](https://reference.metoffice.gov.uk/um/stash/_m01s00i365) |
+|               | CLIM DUST SIZE DIVISION 5 MMR | [m01s00i366](https://reference.metoffice.gov.uk/um/stash/_m01s00i366) |
+|               | CLIM DUST SIZE DIVISION 6 MMR | [m01s00i367](https://reference.metoffice.gov.uk/um/stash/_m01s00i367) |
+| qrclim.ocff85 | CLIM ORG C FOSSIL FUEL (AGED) MMR | [m01s00i369](https://reference.metoffice.gov.uk/um/stash/_m01s00i369) |
+|               | CLIM ORG C FOSSIL FUEL (FRESH) MMR | [m01s00i368](https://reference.metoffice.gov.uk/um/stash/_m01s00i368) |
+|               | CLIM ORG C FOSSIL FUEL (IN-CLOUD)MMR | [m01s00i370](https://reference.metoffice.gov.uk/um/stash/_m01s00i370) |
+| qrclim.sslt85 | CLIM SEA SALT (FILM MODE) NPM3 | [m01s00i357](https://reference.metoffice.gov.uk/um/stash/_m01s00i357) |
+|               | CLIM SEA SALT (JET MODE) NPM3 | [m01s00i358](https://reference.metoffice.gov.uk/um/stash/_m01s00i358) |
+| qrclim.sulp85 | CLIM SULPHATE (ACCUMULATION MODE)MMR | [m01s00i359](https://reference.metoffice.gov.uk/um/stash/_m01s00i359) |
+|               | CLIM SULPHATE (AITKEN MODE) MMR | [m01s00i360](https://reference.metoffice.gov.uk/um/stash/_m01s00i360) |
+|               | CLIM SULPHATE (DISSOLVED) MMR | [m01s00i361](https://reference.metoffice.gov.uk/um/stash/_m01s00i361) |
+
+None of these CM2 STASH codes correspond to the ESM1.5 STASH codes above.
+
 ##### The CLASSIC Aerosol Scheme
 
 ###### Lateral Boundary Conditions (not relevant for global models?)
