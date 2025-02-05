@@ -40,9 +40,9 @@ SO2_low_1849_2015_time_series.nc
 ```
 $ pwd
 /g/data/p66/txz599/data/ancil/CMIP6
-$ ls *_1849_20*.anc
-BC_hi_1849_2015_ESM1.anc  Bio_1849_2015_ESM1.anc  Bio_1849_2015_fasullo.anc  Ndep_1849_2015.anc  OCFF_1849_2015_ESM1.anc  ozone_1849_2015_ESM1.anc  scycl_1849_2015_ESM1_v4.anc
-[pcl851@gadi-login-08 CMIP6]$ for f in $(ls *_1849_20*.anc|grep -v Ndep); do echo $f; mule-pumf --components lookup --stashmaster 7.3 $f 2>/dev/null| grep Field | cut -d'-' -f2 | sort -u; done | more
+$ ls *_1[78]??_20*.anc
+BC_hi_1849_2015_ESM1.anc  Bio_1849_2015_ESM1.anc  Bio_1849_2015_fasullo.anc  CO2_fluxes_ESM_1750_2014.anc  Ndep_1849_2015.anc  OCFF_1849_2015_ESM1.anc  ozone_1849_2015_ESM1.anc  scycl_1849_2015_ESM1_v4.anc
+$ for f in $(ls *_1[78]??_20*.anc|grep -v Ndep); do echo $f; mule-pumf --components lookup --stashmaster 7.3 $f 2>/dev/null| grep Field | cut -d'-' -f2 | sort -u; done | more
 BC_hi_1849_2015_ESM1.anc
  FRESH SOOT HI LEV EMISS KG/M2/S *
 Bio_1849_2015_ESM1.anc
@@ -51,6 +51,8 @@ Bio_1849_2015_ESM1.anc
 Bio_1849_2015_fasullo.anc
  FRESH BIOMASS HI LEV EMISS KG/M2/S *
  FRESH BIOMASS SURF EMISS KG/M2/S *
+CO2_fluxes_ESM_1750_2014.anc
+ CO2 SURFACE EMISSIONS      KG/M**2/S *
 OCFF_1849_2015_ESM1.anc
  FRESH OCFF HI LEV EMISS KG/M2/S *
 ozone_1849_2015_ESM1.anc
@@ -68,6 +70,7 @@ STASH codes corresponding to the Fields above:
 | BC_hi_1849_2015_ESM1.anc | FRESH SOOT HI LEV EMISS KG/M2/S | [m01s00i129](https://reference.metoffice.gov.uk/um/stash/_m01s00i129) |
 | Bio_1849_2015_ESM1.anc | FRESH BIOMASS HI LEV EMISS KG/M2/S | [m01s00i131](https://reference.metoffice.gov.uk/um/stash/_m01s00i131) |
 |                        | FRESH BIOMASS SURF EMISS KG/M2/S | [m01s00i130](https://reference.metoffice.gov.uk/um/stash/_m01s00i130) |
+| CO2_fluxes_ESM_1750_2014.anc | CO2 SURFACE EMISSIONS KG/M**2/S | [m01s00i251](https://reference.metoffice.gov.uk/um/stash/_m01s00i251) |
 | OCFF_1849_2015_ESM1.anc | FRESH OCFF HI LEV EMISS KG/M2/S | [m01s00i135](https://reference.metoffice.gov.uk/um/stash/_m01s00i135) |
 | ozone_1849_2015_ESM1.anc | OZONE ** | [m01s00i060](https://reference.metoffice.gov.uk/um/stash/_m01s00i060) |
 | scycl_1849_2015_ESM1.anc | AMMONIA GAS  EMISSIONS KG/M2/S | [m01s00i127](https://reference.metoffice.gov.uk/um/stash/_m01s00i127) |
