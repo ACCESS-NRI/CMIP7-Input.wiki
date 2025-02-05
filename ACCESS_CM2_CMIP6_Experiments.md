@@ -5,7 +5,7 @@
 * u-bk243: [1pctCO2](ACCESS_CM2_CMIP6_DECK#1pctco2) 
 * u-bj595: [Abrupt4xCO2](ACCESS_CM2_CMIP6_DECK#abrupt-4xco2)
 * : [AMIP simulation (atmosphere-only; 1979-2014)](ACCESS_CM2_CMIP6_DECK#amip)
-* u-bi889: [Pre-industrial control experiment (1850)](ACCESS_CM2_CMIP6_DECK#picontrol)
+* [u-bi889](https://code.metoffice.gov.uk/trac/TI/wiki/SIDAtNCI/Suites/u-bi889): [Pre-industrial control experiment (1850)](ACCESS_CM2_CMIP6_DECK#picontrol)
 
 #### Historical
 * u-bj594 u-bl655 u-bm652: [Historical simulation (1850-2014)](ACCESS_CM2_CMIP6_Historical) 
