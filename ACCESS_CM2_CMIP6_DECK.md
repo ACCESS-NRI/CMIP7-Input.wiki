@@ -18,7 +18,7 @@
 
 [u-bf481](https://code.metoffice.gov.uk/trac/roses-u/browser/b/f/4/8/1) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 PI control simulation NCI version (Broadwell). NCAR LAI. +2% ocean albedo. Fixed rainfall scaling.`
 
-[u-bi889](https://code.metoffice.gov.uk/trac/roses-u/browser/b/i/8/8/9/trunk) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 PI control simulation NCI version (Broadwell). NCAR LAI. +2% ocean albedo. Fixed rainfall scaling.`
+[u-bi889](https://code.metoffice.gov.uk/trac/TI/wiki/SIDAtNCI/Suites/u-bi889) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 PI control simulation NCI version (Broadwell). NCAR LAI. +2% ocean albedo. Fixed rainfall scaling.`
 
 [u-bm135](https://code.metoffice.gov.uk/trac/roses-u/browser/b/m/1/3/5/trunk) `ACCESS CM2-GA7.1 CABLE N96 UM10.6 + 1 degree MOM5 CICE5 PI control simulation. Frozen CMIP6 release testing.`
 
