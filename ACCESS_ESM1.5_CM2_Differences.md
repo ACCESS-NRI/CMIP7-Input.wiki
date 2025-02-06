@@ -9,33 +9,6 @@ ACCESS-ESM1.5 and ACCESS-CM2 differ in many ways that are relevant to input file
 See [MOSRS GA ticket #60](https://code.metoffice.gov.uk/trac/GA/ticket/60) and especially [the ticket details](https://code.metoffice.gov.uk/trac/GA/wiki/ticket/60/TicketDetails) and [full ticket details](https://code.metoffice.gov.uk/trac/GA/wiki/ticket/60/TicketDetails60). To allow for the [development of the UKESM model](https://code.metoffice.gov.uk/trac/UKESM/attachment/wiki/Timeline/UKCA_GLOMAP_MODE_development_plan13-14.pdf), between UM vn8.6 and UM vn10.2 the UM aerosol scheme was changed from the [CLASSIC aerosol scheme](https://code.metoffice.gov.uk/doc/um/vn13.7/papers/umdp_020.pdf) to the [GLOMAP-mode UKCA aerosol scheme](https://code.metoffice.gov.uk/doc/um/vn13.7/papers/umdp_084.pdf). This affected many stash codes and ancillary files. Consequently, the aerosol-related ancillary files for ACCESS-ESM1.5 (UM vn7.3) and [ACCESS-CM2 (UM vn10.6, GA7.1)](https://www.publish.csiro.au/ES/pdf/ES19040) for each of the same CMIP6 forcings are completely different.
 
 #### Example:
-
-##### `CMIP6_ANCIL`
-```
-$ pwd
-/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/timeseries_1850-2014/AerosolChemistryEmissions/v1
-$ for f in *_1849_20*.nc;do echo $f; ncdump -h $f|grep "long_name"|grep -v "time:"; done|more
-BC_biofuel_1849_2015_time_series.nc
-		emissions_BC_biofuel:long_name = "BC biofuel surf emissions" ;
-BC_biomass_high_1849_2015_time_series.nc
-		emissions_BC_biomass_high:long_name = "BC biomass high level emissions" ;
-BC_biomass_low_1849_2015_time_series.nc
-		emissions_BC_biomass_low:long_name = "BC biomass surface emissions" ;
-BC_fossil_1849_2015_time_series.nc
-		emissions_BC_fossil:long_name = "BC fossil fuel surf emissions" ;
-OC_biofuel_1849_2015_time_series.nc
-		emissions_OC_biofuel:long_name = "OC biofuel surf emissions expressed as carbon" ;
-OC_biomass_high_1849_2015_time_series.nc
-		emissions_OC_biomass_high:long_name = "OC biomass high level emissions expressed as carbon" ;
-OC_biomass_low_1849_2015_time_series.nc
-		emissions_OC_biomass_low:long_name = "OC biomass surface emissions expressed as carbon" ;
-OC_fossil_1849_2015_time_series.nc
-		emissions_OC_fossil:long_name = "OC fossil fuel surf emissions expressed as carbon" ;
-SO2_high_1849_2015_time_series.nc
-		emissions_SO2_high_kgSO2:long_name = "SO2 high level emissions" ;
-SO2_low_1849_2015_time_series.nc
-		emissions_SO2_low_kgSO2:long_name = "SO2 low level emissions" ;
-```
 ##### ACCESS-ESM1.5
 ```
 $ pwd
@@ -77,6 +50,33 @@ STASH codes corresponding to the Fields above:
 |                          | DIMETHYL SULPHIDE EMISSIONS (ANCIL) | [m01s00i059](https://reference.metoffice.gov.uk/um/stash/_m01s00i059) |
 |                          | HIGH LEVEL  SO2 EMISSIONS KG/M2/S | [m01s00i126](https://reference.metoffice.gov.uk/um/stash/_m01s00i126) |
 |                          | SULPHUR DIOXIDE EMISSIONS | [m01s00i058](https://reference.metoffice.gov.uk/um/stash/_m01s00i058) |
+
+##### `CMIP6_ANCIL`
+```
+$ pwd
+/g/data/access/TIDS/CMIP6_ANCIL/data/ancils/n96e/timeseries_1850-2014/AerosolChemistryEmissions/v1
+$ for f in *_1849_20*.nc;do echo $f; ncdump -h $f|grep "long_name"|grep -v "time:"; done|more
+BC_biofuel_1849_2015_time_series.nc
+		emissions_BC_biofuel:long_name = "BC biofuel surf emissions" ;
+BC_biomass_high_1849_2015_time_series.nc
+		emissions_BC_biomass_high:long_name = "BC biomass high level emissions" ;
+BC_biomass_low_1849_2015_time_series.nc
+		emissions_BC_biomass_low:long_name = "BC biomass surface emissions" ;
+BC_fossil_1849_2015_time_series.nc
+		emissions_BC_fossil:long_name = "BC fossil fuel surf emissions" ;
+OC_biofuel_1849_2015_time_series.nc
+		emissions_OC_biofuel:long_name = "OC biofuel surf emissions expressed as carbon" ;
+OC_biomass_high_1849_2015_time_series.nc
+		emissions_OC_biomass_high:long_name = "OC biomass high level emissions expressed as carbon" ;
+OC_biomass_low_1849_2015_time_series.nc
+		emissions_OC_biomass_low:long_name = "OC biomass surface emissions expressed as carbon" ;
+OC_fossil_1849_2015_time_series.nc
+		emissions_OC_fossil:long_name = "OC fossil fuel surf emissions expressed as carbon" ;
+SO2_high_1849_2015_time_series.nc
+		emissions_SO2_high_kgSO2:long_name = "SO2 high level emissions" ;
+SO2_low_1849_2015_time_series.nc
+		emissions_SO2_low_kgSO2:long_name = "SO2 low level emissions" ;
+```
 
 ##### ACCESS-CM2
 ```
