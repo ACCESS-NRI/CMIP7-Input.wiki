@@ -8,10 +8,9 @@
 
 #### [input4MIPs CMIP6Plus delivery summary](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/database-views/input4MIPs_delivery-summary_CMIP6Plus.html)
 
-## CMIP6 forcing datasets
-### [CMIP6 Forcing Datasets Summary](https://docs.google.com/document/d/1pU9IiJvPJwRvIgVaSDdJ4O0Jeorv_2ekEtted34K9cA/edit?tab=t.0#heading=h.kbcgohrf04fo) 
-
-## Forcing and input documentation organized by dataset
+## CMIP7 forcings
+### [CMIP7 forcings workshop October 2024: Pathway to regular and sustained delivery of climate forcing datasets](https://wcrp-cmip.org/event/forcings-workshop/)
+### Forcing and input documentation organized by CMIP7 forcing dataset
 
 1. [Anthropogenic short-lived climate forcer (SLCF) and CO2 emissions](Forcings_AnthropogenicSLCF_CO2Emissions)
 1. [Open biomass burning emissions](Forcings_OpenBiomassBurningEmissions)
@@ -25,6 +24,9 @@
 1. [AMIP sea-surface temperature and sea-ice boundary forcing](Forcings_AMIP_SST_SeaIceBoundaryForcing)
 1. [Aerosol optical properties/MACv2-SP](Forcings_AerosolOpticalPropertiesMACv2SP)
 1. [Population density](Forcings_Population)
+
+## CMIP6 forcings
+### [CMIP6 Forcing Datasets Summary](https://docs.google.com/document/d/1pU9IiJvPJwRvIgVaSDdJ4O0Jeorv_2ekEtted34K9cA/edit?tab=t.0#heading=h.kbcgohrf04fo) 
 
 ## CMIP forcings vs UK forcing projects
 
