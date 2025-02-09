@@ -1,4 +1,4 @@
-# Rose/Cylc code and suites for producing CMIP7 ancillaries from forcings
+# Python code and Rose/Cylc suites for producing UKCMIP7 ancillaries from forcings
 
 ## [Guidance for developing CMIP Forcing Data processing code](https://code.metoffice.gov.uk/trac/UKESM/wiki/CMIP7ForcingCode)
 
