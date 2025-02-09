@@ -1,6 +1,4 @@
-# Python code and Rose/Cylc suites for producing UKCMIP7 ancillaries from forcings
-
-## [Guidance for developing CMIP Forcing Data processing code](https://code.metoffice.gov.uk/trac/UKESM/wiki/CMIP7ForcingCode)
+# Rose/Cylc suites for producing UKCMIP7 ancillaries from forcings
 
 ## [The current CMIP7 Ancillary Suite is u-dk356](https://code.metoffice.gov.uk/trac/roses-u/browser/d/k/3/5/6/trunk)
 
