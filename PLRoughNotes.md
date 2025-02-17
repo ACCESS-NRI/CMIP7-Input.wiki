@@ -55,3 +55,4 @@ clim_fcg_levls_n2o=4.1451e-07,4.1461e-07,4.1472e-07,4.1483e-07,4.1496e-07,
 clim_fcg_levls_so4=167*-32768.0
 ...
 ```
+A correponding ticket for UKCMIP6 is https://code.metoffice.gov.uk/trac/ukcmip6/ticket/5
