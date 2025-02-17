@@ -27,3 +27,31 @@ YEARS          CO2          CH4          N2O       CFC_11       CFC_12      CFC_
    YEARS      DUMM0   CO2   CH4   N2O   HFC125   HFC134a   CFC_11   CFC_12   DUMM1   CFC_113   CFC_114   CFC_115   CARB_TET   MCF   HCFC_22   HCFC_141B   HCFC_142B   HALON1211   HALON1202   HALON1301   HALON2402   CH3BR   CH3CL   DUMM2
    1850    -0.0000e+00    2.8432e+02    8.0825e+02    2.7302e+02    0.0000e+00    0.0000e+00    0.0000e+00    0.0000e+00    -0.0000e+00    0.0000e+00    0.0000e+00    0.0000e+00    2.5000e-02    0.0000e+00    0.0000e+00    0.0000e+00    0.0000e+00    4.4466e-03    0.0000e+00    0.0000e+00    0.0000e+00    5.3000e+00    4.5700e+02    -0.0000e+00
 ```
+
+For ACCESS-CM2 historical, see 
+```
+ncdump -h /g/data/fs38/publications/CMIP6/CMIP/CSIRO-ARCCSS/ACCESS-CM2/historical/r1i1p1f1/Amon/ci/gn/files/d20191108/ci_Amon_ACCESS-CM2_historical_r1i1p1f1_gn_185001-201412.nc
+...
+		:notes = "Exp: CM2-historical; Local ID: bj594; Variable: ci ([\'fld_s05i269\'])" ;
+```
+In https://code.metoffice.gov.uk/trac/roses-u/browser/b/j/5/9/4/trunk/app/um/rose-app.conf
+```
+[namelist:clmchfcg]
+clim_fcg_levls_cfc11=167*-32768.0
+clim_fcg_levls_cfc113=167*-32768.0
+clim_fcg_levls_cfc114=167*-32768.0
+clim_fcg_levls_cfc12=62*6.8996e-11,6.9059e-11,6.9141e-11,6.9181e-11,6.9284e-11,
+...
+clim_fcg_levls_ch4=4.4634e-07,4.4639e-07,4.4644e-07,4.4669e-07,4.4724e-07,
+...
+clim_fcg_levls_co2=4.3155e-04,4.3174e-04,4.3192e-04,4.3214e-04,4.3235e-04, 
+...	
+clim_fcg_levls_hcfc22=167*-32768.0
+clim_fcg_levls_hfc125=167*-32768.0
+clim_fcg_levls_hfc134a=9*6.7456e-11,10*6.7457e-11,7*6.7458e-11,6*6.7459e-11,
+...
+clim_fcg_levls_n2o=4.1451e-07,4.1461e-07,4.1472e-07,4.1483e-07,4.1496e-07,
+...
+clim_fcg_levls_so4=167*-32768.0
+...
+```
