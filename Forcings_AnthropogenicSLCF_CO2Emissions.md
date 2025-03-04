@@ -25,9 +25,38 @@ As at 2025-01-30:
 [(source_id = CEDS-CMIP-2024-10-21 OR CEDS-CMIP-2024-10-21-supplemental OR CEDS-CMIP-2024-11-25)](https://aims2.llnl.gov/search?project=input4MIPs&versionType=all&activeFacets=%7B%22source_id%22%3A%5B%22CEDS-CMIP-2024-10-21%22%2C%22CEDS-CMIP-2024-10-21-supplemental%22%2C%22CEDS-CMIP-2024-11-25%22%5D%7D)
 
 ##### NCI file system
-
+As at 2025-03-04:
 ```
-gadi:
+[pcl851@gadi-login-02 input4MIPs]$ ls /g/data/qv56/replicas/input4MIPs/CMIP6Plus/CMIP/PNNL-JGCRI/CEDS-CMIP-2024-10-21
+atmos
+[pcl851@gadi-login-02 input4MIPs]$ ls /g/data/qv56/replicas/input4MIPs/CMIP6Plus/CMIP/PNNL-JGCRI/CEDS-CMIP-2024-10-21/
+atmos
+[pcl851@gadi-login-02 input4MIPs]$ ls /g/data/qv56/replicas/input4MIPs/CMIP6Plus/CMIP/PNNL-JGCRI/CEDS-CMIP-2024-10-21-supplemental/
+atmos
+[pcl851@gadi-login-02 input4MIPs]$ ls /g/data/qv56/replicas/input4MIPs/CMIP6Plus/CMIP/PNNL-JGCRI/CEDS-CMIP-2024-11-25/
+atmos
+[pcl851@gadi-login-02 input4MIPs]$ ls /g/data/qv56/replicas/input4MIPs/CMIP6Plus/CMIP/PNNL-JGCRI/CEDS-CMIP-2024-11-25-supplemental/
+atmos
+```
+Example:
+```
+[pcl851@gadi-login-02 input4MIPs]$ ls /g/data/qv56/replicas/input4MIPs/CMIP6Plus/CMIP/PNNL-JGCRI/*/atmos/mon
+/g/data/qv56/replicas/input4MIPs/CMIP6Plus/CMIP/PNNL-JGCRI/CEDS-CMIP-2024-10-21/atmos/mon:
+BC_em_AIR_anthro  CH4_em_AIR_anthro  CO2_em_AIR_anthro  CO_em_AIR_anthro  N2O_em_AIR_anthro  NH3_em_AIR_anthro  NMVOC_em_AIR_anthro  NMVOC_em_anthro  NOx_em_AIR_anthro  OC_em_AIR_anthro  SO2_em_AIR_anthro
+
+/g/data/qv56/replicas/input4MIPs/CMIP6Plus/CMIP/PNNL-JGCRI/CEDS-CMIP-2024-10-21-supplemental/atmos/mon:
+VOC01_alcohols_em_speciated_VOC_anthro  VOC06_hexanes_pl_em_speciated_VOC_anthro  VOC13_benzene_em_speciated_VOC_anthro     VOC18_esters_em_speciated_VOC_anthro      VOC23_ketones_em_speciated_VOC_anthro
+VOC02_ethane_em_speciated_VOC_anthro    VOC07_ethene_em_speciated_VOC_anthro      VOC14_toluene_em_speciated_VOC_anthro     VOC19_ethers_em_speciated_VOC_anthro      VOC24_acids_em_speciated_VOC_anthro
+VOC03_propane_em_speciated_VOC_anthro   VOC08_propene_em_speciated_VOC_anthro     VOC15_xylene_em_speciated_VOC_anthro      VOC20_chlorinate_em_speciated_VOC_anthro  VOC25_other_voc_em_speciated_VOC_anthro
+VOC04_butanes_em_speciated_VOC_anthro   VOC09_ethyne_em_speciated_VOC_anthro      VOC16_trimethylb_em_speciated_VOC_anthro  VOC21_methanal_em_speciated_VOC_anthro
+VOC05_pentanes_em_speciated_VOC_anthro  VOC12_other_alke_em_speciated_VOC_anthro  VOC17_other_arom_em_speciated_VOC_anthro  VOC22_other_alka_em_speciated_VOC_anthro
+
+/g/data/qv56/replicas/input4MIPs/CMIP6Plus/CMIP/PNNL-JGCRI/CEDS-CMIP-2024-11-25/atmos/mon:
+BC_em_anthro  CH4_em_anthro  CO2_em_anthro  CO_em_anthro  N2O_em_anthro  NH3_em_anthro  NOx_em_anthro  OC_em_anthro  SO2_em_anthro
+
+/g/data/qv56/replicas/input4MIPs/CMIP6Plus/CMIP/PNNL-JGCRI/CEDS-CMIP-2024-11-25-supplemental/atmos/mon:
+BC_em_SOLID_BIOFUEL_anthro   CO2_em_SOLID_BIOFUEL_anthro  N2O_em_SOLID_BIOFUEL_anthro  NMVOC_em_SOLID_BIOFUEL_anthro  OC_em_SOLID_BIOFUEL_anthro
+CH4_em_SOLID_BIOFUEL_anthro  CO_em_SOLID_BIOFUEL_anthro   NH3_em_SOLID_BIOFUEL_anthro  NOx_em_SOLID_BIOFUEL_anthro    SO2_em_SOLID_BIOFUEL_anthro
 ```
 
 ### CMIP6
