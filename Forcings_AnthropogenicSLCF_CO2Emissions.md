@@ -24,11 +24,84 @@ As at 2025-01-30:
 
 [(source_id = CEDS-CMIP-2024-10-21 OR CEDS-CMIP-2024-10-21-supplemental OR CEDS-CMIP-2024-11-25)](https://aims2.llnl.gov/search?project=input4MIPs&versionType=all&activeFacets=%7B%22source_id%22%3A%5B%22CEDS-CMIP-2024-10-21%22%2C%22CEDS-CMIP-2024-10-21-supplemental%22%2C%22CEDS-CMIP-2024-11-25%22%5D%7D)
 
+##### NCI file system
+
+```
+gadi:
+```
+
 ### CMIP6
 
 #### Forcings
 ##### input4MIPS query
 [(source_id = CEDS-2017-05-18 OR CEDS-2017-05-18-supplemental-data OR CEDS-2017-08-30)](https://aims2.llnl.gov/search?project=input4MIPs&versionType=all&activeFacets=%7B%22source_id%22%3A%5B%22CEDS-2017-05-18%22%2C%22CEDS-2017-05-18-supplemental-data%22%2C%22CEDS-2017-08-30%22%5D%7D)
+
+##### NCI file system
+```
+[pcl851@gadi-login-02 input4MIPs]$ ls /g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18/
+atmos
+[pcl851@gadi-login-02 input4MIPs]$ ls /g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/
+atmos
+```
+Example:
+```
+[pcl851@gadi-login-02 input4MIPs]$ ls /g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18*/atmos/mon/*/gn/*/*175001*.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18/atmos/mon/BC-em-AIR-anthro/gn/v20170519/BC-em-AIR-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18/atmos/mon/BC-em-anthro/gn/v20170519/BC-em-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18/atmos/mon/CO2-em-AIR-anthro/gn/v20170519/CO2-em-AIR-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18/atmos/mon/CO2-em-anthro/gn/v20170519/CO2-em-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18/atmos/mon/CO-em-AIR-anthro/gn/v20170519/CO-em-AIR-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18/atmos/mon/CO-em-anthro/gn/v20170519/CO-em-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18/atmos/mon/NH3-em-AIR-anthro/gn/v20170519/NH3-em-AIR-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18/atmos/mon/NH3-em-anthro/gn/v20170519/NH3-em-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18/atmos/mon/NMVOC-em-AIR-anthro/gn/v20170519/NMVOC-em-AIR-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18/atmos/mon/NMVOC-em-anthro/gn/v20170519/NMVOC-em-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18/atmos/mon/NOx-em-AIR-anthro/gn/v20170519/NOx-em-AIR-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18/atmos/mon/NOx-em-anthro/gn/v20170519/NOx-em-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18/atmos/mon/OC-em-AIR-anthro/gn/v20170519/OC-em-AIR-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18/atmos/mon/OC-em-anthro/gn/v20170519/OC-em-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18/atmos/mon/SO2-em-AIR-anthro/gn/v20170519/SO2-em-AIR-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18/atmos/mon/SO2-em-anthro/gn/v20170519/SO2-em-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/BC-em-SOLID-BIOFUEL-anthro/gn/v20170519/BC-em-SOLID-BIOFUEL-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/CO-em-SOLID-BIOFUEL-anthro/gn/v20170519/CO-em-SOLID-BIOFUEL-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/NH3-em-SOLID-BIOFUEL-anthro/gn/v20170519/NH3-em-SOLID-BIOFUEL-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/NMVOC-em-SOLID-BIOFUEL-anthro/gn/v20170519/NMVOC-em-SOLID-BIOFUEL-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/NOx-em-SOLID-BIOFUEL-anthro/gn/v20170519/NOx-em-SOLID-BIOFUEL-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/OC-em-SOLID-BIOFUEL-anthro/gn/v20170519/OC-em-SOLID-BIOFUEL-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/SO2-em-SOLID-BIOFUEL-anthro/gn/v20170519/SO2-em-SOLID-BIOFUEL-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC01-alcohols-em-speciated-VOC-anthro/gn/v20170519/VOC01-alcohols-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC02-ethane-em-speciated-VOC-anthro/gn/v20170519/VOC02-ethane-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC03-propane-em-speciated-VOC-anthro/gn/v20170519/VOC03-propane-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC04-butanes-em-speciated-VOC-anthro/gn/v20170519/VOC04-butanes-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC05-pentanes-em-speciated-VOC-anthro/gn/v20170519/VOC05-pentanes-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC06-hexanes-pl-em-speciated-VOC-anthro/gn/v20170519/VOC06-hexanes-pl-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC07-ethene-em-speciated-VOC-anthro/gn/v20170519/VOC07-ethene-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC08-propene-em-speciated-VOC-anthro/gn/v20170519/VOC08-propene-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC09-ethyne-em-speciated-VOC-anthro/gn/v20170519/VOC09-ethyne-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC12-other-alke-em-speciated-VOC-anthro/gn/v20170519/VOC12-other-alke-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC13-benzene-em-speciated-VOC-anthro/gn/v20170519/VOC13-benzene-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC14-toluene-em-speciated-VOC-anthro/gn/v20170519/VOC14-toluene-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC15-xylene-em-speciated-VOC-anthro/gn/v20170519/VOC15-xylene-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC16-trimethylb-em-speciated-VOC-anthro/gn/v20170519/VOC16-trimethylb-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC17-other-arom-em-speciated-VOC-anthro/gn/v20170519/VOC17-other-arom-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC18-esters-em-speciated-VOC-anthro/gn/v20170519/VOC18-esters-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC19-ethers-em-speciated-VOC-anthro/gn/v20170519/VOC19-ethers-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC20-chlorinate-em-speciated-VOC-anthro/gn/v20170519/VOC20-chlorinate-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC21-methanal-em-speciated-VOC-anthro/gn/v20170519/VOC21-methanal-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC22-other-alka-em-speciated-VOC-anthro/gn/v20170519/VOC22-other-alka-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC23-ketones-em-speciated-VOC-anthro/gn/v20170519/VOC23-ketones-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC24-acids-em-speciated-VOC-anthro/gn/v20170519/VOC24-acids-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+/g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/atmos/mon/VOC25-other-voc-em-speciated-VOC-anthro/gn/v20170519/VOC25-other-voc-em-speciated-VOC-anthro_input4MIPs_emissions_CMIP_CEDS-2017-05-18-supplemental-data_gn_175001-179912.nc
+[pcl851@gadi-login-02 input4MIPs]$ ls /g/data/qv56/replicas/input4MIPs/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18*/atmos/mon/*/gn/*/*175001*.nc|wc -l
+46
+```
+##### Jasmin file system
+```
+[pcl900@sci-vm-01 ~]$ ls /gws/nopw/j04/cmip6_prep_vol1/input4MIPs/aims3.llnl.gov/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18/
+atmos
+[pcl900@sci-vm-01 ~]$ ls /gws/nopw/j04/cmip6_prep_vol1/input4MIPs/aims3.llnl.gov/CMIP6/CMIP/PNNL-JGCRI/CEDS-2017-05-18-supplemental-data/
+atmos
+```
 ##### AerosolChemistryEmissions
 Forcing files corresponding to CMIP6 Input4MIPS files are on Jasmin at
 ```
