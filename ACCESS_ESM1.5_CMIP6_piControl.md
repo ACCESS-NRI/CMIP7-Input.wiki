@@ -63,11 +63,10 @@ BC_hi_1850_ESM1.anc    CABLE-AUX-1.4/         Ndep_1850_ESM1.anc   qrclim.slt   
 Bio_1850_ESM1.anc      cable_vegfunc_N96.anc  OCFF_1850_ESM1.anc   qrclim.smow  scycl_1850_ESM1_v4.anc  spec3a_sw_hadgem1_6on  sulpc_oxidants_N96_L38
 biogenic_351sm.N96L38  DMS_conc.N96           ozone_1850_ESM1.anc  qrparm.mask  SOURCES                 stasets/               vertlevs_G3
 ```
-   * `atmosphere` files
+   * The following `atmosphere` files have identical fieldsfile contents to those in `/g/data/p66/txz599/data/ancil/CMIP6`.
 ``` 
 BC_hi_1850_ESM1.anc  Bio_1850_ESM1.anc  Ndep_1850_ESM1.anc   OCFF_1850_ESM1.anc  ozone_1850_ESM1.anc
 ```
-have identical Fields File contents to those in `/g/data/p66/txz599/data/ancil/CMIP6`.
-   * `atmosphere/qrparm.mask` has identical Fields File contents to `/projects/access/data/ancil/access_v2/atmosphere/qrparm.mask`
+   * The `atmosphere/qrparm.mask` file has identical fieldsfile contents to `/projects/access/data/ancil/access_v2/atmosphere/qrparm.mask`
 
 ### [ACCESS-NRI preindustrial+concentrations configuration](https://github.com/ACCESS-NRI/access-esm1.5-configs/tree/release-preindustrial%2Bconcentrations)
