@@ -13,6 +13,63 @@
 $ ls -lh HI-05/*.init
 -rw-r--r-- 1 txz599 p66 52K Jul  8  2019 HI-05/HI-05.init
 ```
+
+#### Inputs
+* Ancil directory `/g/data/p66/txz599/data/ancil/CMIP6`.
+* Ancil files -- aerosols.
+```
+$ grep '^  [A-Z].*AFILE=.*1849*' HI-05/HI-05.init|sort
+  BIO_AFILE=Bio_1849_2015_ESM1.anc
+  OCFF_AFILE=OCFF_1849_2015_ESM1.anc
+  OZONE_AFILE=ozone_1849_2015_ESM1.anc
+  SOOT_AFILE=BC_hi_1849_2015_ESM1.anc
+  SULP_AFILE=scycl_1849_2015_ESM1_v4.anc
+```
+* Process step 1 -- aerosols.
+```
+  module load python
+  ~access/data/ACCESS_CMIP5/utils/set_ancil_initday1.py $BIO_AFILE
+  ...
+$ cat ~access/data/ACCESS_CMIP5/utils/set_ancil_initday1.py
+#!/usr/bin/env python2
+# Change the initial date of a UM ancillary file to day 1
+...
+```
+* Input files - OASIS3
+```
+inputdir=/projects/access/data/ACCESS_CMIP5
+...
+  # Get input files for oasis3:
+  cd $cplrundir/
+  # a. ref and grids data
+  cp -f $inputdir/oasis3/cf_name_table.txt .
+  cp -f $inputdir/oasis3/oasis3_grids_20101208.nc       grids.nc
+  cp -f $inputdir/oasis3/oasis3_masks_20101208.nc       masks.nc
+  cp -f $inputdir/oasis3/oasis3_areas_20101208.nc       areas.nc
+
+  cp -f  $inputdir/oasis3-mct/rmp_um*.nc $atmrundir/
+  cp -f  $inputdir/oasis3-mct/rmp_cice*.nc $icerundir/
+
+  # b. the pre-processed coupling restart files:
+#  cp -f $inputdir/oasis3/a2i_24fields_20100130.nc       a2i.nc
+#  cp -f $inputdir/oasis3/o2i_7fields_20100130.nc        o2i.nc
+#  cp -f $inputdir/oasis3/i2a_18fields_20100130.nc       i2a.nc
+#
+if (( $cold_start == 1 )); then  
+  #co2 fields added
+  cp -f $inputdir/oasis3-mct/a2i_26fields_20100130.nc       a2i.nc
+  cp -f $inputdir/oasis3-mct/o2i_9fields_20100130.nc        o2i.nc
+  cp -f $inputdir/oasis3-mct/i2a_20fields_20100130.nc       i2a.nc
+else  #warm start --> for historical run, cold_start must be 0
+    cp ${ic_archivedir}/cpl/*.nc-${ic_edate} ${archivedir}/restart/cpl/ 
+    rename $ic_edate $realedate ${archivedir}/restart/cpl/*.nc-$ic_edate
+
+    cp ${archivedir}/restart/cpl/a2i.nc-${prevdate} $cplrundir/a2i.nc
+    cp ${archivedir}/restart/cpl/o2i.nc-${prevdate} $cplrundir/o2i.nc
+    cp ${archivedir}/restart/cpl/i2a.nc-${prevdate} $cplrundir/i2a.nc
+
+fi #cold_start
+```
 #### Outputs
 * Directory `/g/data/fs38/publications/CMIP6/CMIP/CSIRO/ACCESS-ESM1-5/historical
 ```
