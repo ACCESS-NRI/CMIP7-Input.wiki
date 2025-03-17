@@ -51,15 +51,10 @@ inputdir=/projects/access/data/ACCESS_CMIP5
   cp -f  $inputdir/oasis3-mct/rmp_cice*.nc $icerundir/
 
   # b. the pre-processed coupling restart files:
-#  cp -f $inputdir/oasis3/a2i_24fields_20100130.nc       a2i.nc
-#  cp -f $inputdir/oasis3/o2i_7fields_20100130.nc        o2i.nc
-#  cp -f $inputdir/oasis3/i2a_18fields_20100130.nc       i2a.nc
-#
+...
 if (( $cold_start == 1 )); then  
   #co2 fields added
-  cp -f $inputdir/oasis3-mct/a2i_26fields_20100130.nc       a2i.nc
-  cp -f $inputdir/oasis3-mct/o2i_9fields_20100130.nc        o2i.nc
-  cp -f $inputdir/oasis3-mct/i2a_20fields_20100130.nc       i2a.nc
+...
 else  #warm start --> for historical run, cold_start must be 0
     cp ${ic_archivedir}/cpl/*.nc-${ic_edate} ${archivedir}/restart/cpl/ 
     rename $ic_edate $realedate ${archivedir}/restart/cpl/*.nc-$ic_edate
