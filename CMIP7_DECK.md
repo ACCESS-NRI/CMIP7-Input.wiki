@@ -18,6 +18,18 @@ For the source data for this page, see [the CMIP AR7 Fast Track experiment viewe
 | piClim-control        | RFMIP [3,Table 1] | Preindustrial <br /> with prescribed <br /> SST and SIC | All 1850, CO2 <br /> prescribed <br /> concentration | Same as <br /> piControl | Same as <br /> piControl | 1 | 30 |
 | piControl             | DECK  [2,A1.2] | Coupled <br /> atmosphere- <br /> ocean <br /> preindustrial <br /> control | All 1850, <br /> prescribed CO2 <br /> concentration | Fixed mean <br /> radiative <br /> forcing <br /> matching <br /> historical | Fixed mean <br /> value <br /> matching <br /> first two <br /> solar cycles <br /> of historical | 1 | 400+ |
 
+The column "Anthropogenic Forcing" above refers to all 7 of the following forcings in [1, Table 2], including some natural forcings:
+
+| Forcing dataset | Short description |
+| --------------- | ----------------- |
+| Anthropogenic short-lived <br /> climate forcer (SLCF) and <br /> CO2 emissions | Gridded monthly mean historical emission estimates by sector, and fuel for  <br />anthropogenic aerosol and precursor compounds, and CO2, CH4 and N2O. |
+| Open biomass burning <br /> emissions | Gridded monthly estimates of open biomass burning emissions (forests, <br /> grasslands, agricultural waste burning on fields, peatlands). |
+| Land use | Gridded annual estimates of the fractional land-use patterns, underlying <br /> land-use transitions, and key agricultural management information. |
+| Greenhouse gas historical <br /> concentrations | Consolidated data sets of historical atmospheric (volume) mixing ratios of <br /> 43 greenhouse gases and ozone depleting substances. |
+| Ozone concentrations | TBD, expected: Gridded monthly mean 3-D ozone mixing ratios. |
+| Nitrogen deposition  | TBD, expected: Gridded monthly mean 2-D nitrogen deposition flux.  |
+| Aerosol optical <br /> properties/MACv2-SP | Anthropogenic aerosol optical properties for a number of key plumes <br /> based on the MACv2-SP parameterization |
+
 References
 
 [[1]](https://egusphere.copernicus.org/preprints/2024/egusphere-2024-3874/) Dunne, John Patrick, et al. 
