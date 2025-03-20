@@ -2,11 +2,11 @@
 
 ## input4MIPS top level documentation
 
-### [input4MIPS Controlled Vocabularies](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/)
+### [input4MIPS Controlled Vocabularies](https://input4mips-cvs.readthedocs.io/en/latest/)
 
-#### [input4MIPS Controlled Vocabularies - dataset overviews](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/dataset-overviews/)
+#### [input4MIPS Controlled Vocabularies - dataset overviews](https://input4mips-cvs.readthedocs.io/en/latest/dataset-overviews/)
 
-#### [input4MIPs CMIP6Plus delivery summary](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/database-views/input4MIPs_delivery-summary_CMIP6Plus.html)
+#### [input4MIPs CMIP6Plus delivery summary](https://input4mips-cvs.readthedocs.io/en/latest/database-views/input4MIPs_delivery-summary_CMIP6Plus.html)
 
 ## CMIP7 forcings
 ### [CMIP7 forcings workshop October 2024: Pathway to regular and sustained delivery of climate forcing datasets](https://wcrp-cmip.org/event/forcings-workshop/)
