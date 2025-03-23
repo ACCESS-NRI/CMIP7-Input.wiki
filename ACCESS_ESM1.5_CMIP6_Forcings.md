@@ -2,7 +2,7 @@
 ## [ACCESS CMIP6 datasets paper](https://www.publish.csiro.au/ES/pdf/ES21031)
 This paper describes both the ACCESS-ESM1.6 and ACCESS-CM2 CMIP6 experiments, including the treatment of forcing data.
 Section 2.2 describes the experiments. Section 2.3 describes the forcing data. 
-CMIP6 Forcing data for ESM1.5 is described by forcing type.
+CMIP6 Forcing data for ESM1.5 is described by forcing type as follows.
 
 ### 2.3 Forcings
 
