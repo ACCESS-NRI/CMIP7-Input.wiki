@@ -12,15 +12,15 @@ chemistry emissions and ozone (Eyring et al. 2016). Land-use
 and land-cover forcing variations have also been implemented for ACCESS-ESM1.5. Most of the input forcing data
 were supplied either directly from CMIP6 by input4MIPs (Meinshausen and Vogel 2016; Durack et al. 2018) or prepared by the UKMO for use in their HadGEM3-GC31-LL CMIP6 submission. Other forcings were determined as specified below."
 
-"Idealised experiments in CMIP6, such as 1pctCO2 and abrupt-4xCO2, largely follow the piControl, with historical
-data used in the historical and related experiments (such as DAMIP; Gillett et al. 2016) and the amip simulation. Other
-MIPs provide or specify additional forcing data (e.g. ScenarioMIP; O’Neill et al. 2016) or protocols (e.g. RFMIP;
+"Idealised experiments in CMIP6, such as **1pctCO2** and **abrupt-4xCO2**, largely follow the **piControl**, with historical
+data used in the **historical** and related experiments (such as **DAMIP**; Gillett et al. 2016) and the **amip** simulation. Other
+MIPs provide or specify additional forcing data (e.g. ScenarioMIP; O’Neill et al. 2016) or protocols (e.g. **RFMIP**;
 Pincus et al. 2016)."
 
 "In general, we adopted the same forcing files for ACCESS-CM2 as were used for HadGEM3-GC3.1 (Sellar et al. 2020),
 whereas ACCESS-ESM1.5 required further alterations to input data, including interpolation to the HadGAM2 grid, or
-the use of separately prepared ancillary data as with land-use change forcings. The forcings used for the PMIP (Kageyama
-et al. 2018) experiments performed with the ACCESS-ESM1.5 (lig127k and midHolocene) follow the PMIP4 protocols (Otto-Bliesner et al. 2017)."
+the use of separately prepared ancillary data as with land-use change forcings. The forcings used for the **PMIP** (Kageyama
+et al. 2018) experiments performed with the ACCESS-ESM1.5 (**lig127k** and **midHolocene**) follow the PMIP4 protocols (Otto-Bliesner et al. 2017)."
 
 #### 2.3.1 Solar variability
 
