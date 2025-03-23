@@ -95,4 +95,28 @@ input data originated from the ozone data sets of Morgenstern et al. (2017) for 
 "In ACCESS-CM2 simulations (except for piControl), an additional calculation was applied at each simulation year
 in order to ensure that the prescribed ozone and model tropopause remain consistent as the tropopause height
 changes with temperature. ... ACCESS-ESM1.5 has much lower vertical resolution about the tropopause and this adjustment
-would have much less effect and is not included."  
+would have much less effect and is not included."
+
+#### 2.3.6 Land use change and nitrogen deposition
+
+"ACCESS-ESM1.5 uses a simple land-use scheme which allows for annual changes in tile fractions, and reallocates
+carbon, nitrogen and phosphorus pools accordingly (Zhang et al. 2013; Ziehn et al. 2020a). Forcing data for changes in
+vegetation fractions were derived from the Land-Use Harmonisation 2 (LUH2) dataset (Hurtt et al. 2017), which
+were mapped onto the CABLE plant functional types used in the model."
+
+"Nitrogen and phosphorus deposition forcings are used in all ACCESS-ESM1.5 simulations. Nitrogen deposition data are
+provided by CMIP6 (Jones et al. 2016), whereas phosphorus deposition data (not provided in CMIP6) were adopted from
+simulations of the predecessor of ACCESS-ESM1.5, ACCESS-ESM1, based on datasets used in Wang et al. 2010)."
+
+#### 2.3.7 Atmosphere-only sea surface temperature and sea-ice cover forcings
+
+"Sea surface temperatures (SSTs) and sea-ice concentrations are prescribed in the atmosphere-only **amip** simulations of the DECK, the data for which were derived from the input4MIPs datasets of Durack and Taylor (2017), and interpolated to the UM model grid and N96 land-sea fractional mask by the UKMO."
+
+"These data were used in all ACCESS-ESM1.5 amip simulations, ..."
+
+"The SST and sea-ice concentrations were also prescribed in all **RFMIP** experiments. Climatologies were calculated from
+the first 50 years of the **piControl** experiment of each model. These were then interpolated to daily values, and adjusted
+following the AMIP II boundary condition calculation of Taylor et al. (2000) to ensure that the interpolated monthly
+means match the original climatology. No issues arose from these ancillary files, because they were internally consistent
+with each of the models and their associated land-sea masks."
+  
