@@ -11,16 +11,6 @@ CMIP6 Forcing data for ESM1.5 is described by forcing type as follows.
 whereas ACCESS-ESM1.5 required further alterations to input data, including interpolation to the HadGAM2 grid, or
 the use of separately prepared ancillary data as with land-use change forcings."
 
-#### 2.3.2 Stratospheric volcanic aerosol
-
-"Stratospheric volcanic aerosol optical depths (AODs), originating from explosive volcanic events, are determined
-from the zonal mean data of Arfeuille et al. (2014) and Thomason et al. (2018), with aerosol optical properties in
-the solar (shortwave) and terrestrial (longwave) spectrum."
-
-"For ACCESS-ESM1.5, we derived AODs over four equal latitude bands from the simple 550 nm AOD data 
-provided for use in CMIP6 (Ziehn et al. 2020a). A small offset was applied to account for the difference in 
-the average AOD from CMIP6 and the CMIP5 data used for the ACCESS-ESM1-5 spin-up and **piControl**." 
-
 #### 2.3.3 Well-mixed GHGs
 
 "The GHG concentrations are included in ACCESS models as globally uniform annual mass mixing ratios. .... 
@@ -91,7 +81,11 @@ CMIP5 versions of ACCESS. ACCESS-ESM1.5 does not utilise full spectral variation
 * Namelist: `coupling`
 * Field: ` SC=1365.65`
 
-#### 2 Stratospheric volcanic aerosol
+See source code:
+* https://github.com/ACCESS-NRI/UM7/blob/access-esm1.5/umbase_hg3/src/control/coupling/oasis3_umvars_init.F90
+* https://github.com/ACCESS-NRI/UM7/blob/access-esm1.5/umbase_hg3/src/atmosphere/short_wave_radiation/solvar.F90
+
+##### 2 Stratospheric volcanic aerosol
 From [Mackallah C et al. (2022)](https://www.publish.csiro.au/ES/pdf/ES21031) (2.3.2):
 
 "Stratospheric volcanic aerosol optical depths (AODs), originating from explosive volcanic events, are determined
@@ -101,7 +95,15 @@ the solar (shortwave) and terrestrial (longwave) spectrum."
 "For ACCESS-ESM1.5, we derived AODs over four equal latitude bands from the simple 550 nm AOD data 
 provided for use in CMIP6 (Ziehn et al. 2020a). A small offset was applied to account for the difference in 
 the average AOD from CMIP6 and the CMIP5 data used for the ACCESS-ESM1-5 spin-up and **piControl**."
- 
+
+* Namelist file (relative to run directory): `ATM_RUNDIR/input_atm.nml`
+* Namelist: `coupling`
+* Field: ` VOLCTS_val=133.8`
+
+See source code:
+* https://github.com/ACCESS-NRI/UM7/blob/access-esm1.5/umbase_hg3/src/control/coupling/oasis3_umvars_init.F90
+* https://github.com/ACCESS-NRI/UM7/blob/access-esm1.5/umbase_hg3/src/control/top_level/glue_rad-rad_ctl2.F90
+
 * Ancil files:
 ```
 $ grep 1850_ESM1 PI-01/*.init
