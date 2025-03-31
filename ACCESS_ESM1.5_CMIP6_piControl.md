@@ -4,8 +4,6 @@
 This paper describes both the ACCESS-ESM1.6 and ACCESS-CM2 CMIP6 experiments, including the treatment of forcing data.
 Section 2.2 describes the experiments. Section 2.3 describes the forcing data as follows.
 
-### 2.3 Forcings
-
 "In general, we adopted the same forcing files for ACCESS-CM2 as were used for HadGEM3-GC3.1 (Sellar et al. 2020),
 whereas ACCESS-ESM1.5 required further alterations to input data, including interpolation to the HadGAM2 grid, or
 the use of separately prepared ancillary data as with land-use change forcings."
