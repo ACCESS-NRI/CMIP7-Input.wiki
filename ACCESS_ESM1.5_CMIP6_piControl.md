@@ -8,9 +8,8 @@ Section 2.2 describes the experiments. Section 2.3 describes the forcing data as
 whereas ACCESS-ESM1.5 required further alterations to input data, including interpolation to the HadGAM2 grid, or
 the use of separately prepared ancillary data as with land-use change forcings."
 
-
-### ACCESS-ESM1.5 CMIP6 file system locations at NCI
-#### Configurations and experiments
+## ACCESS-ESM1.5 CMIP6 forcings and inputs at NCI
+### Configurations and experiments
 * Directory `/g/data/p66/txz599/ACCESS-ESM1p5/exp/PI-01`
 * Script file `PI-01.init`
 ```
@@ -18,10 +17,10 @@ $ ls -lh PI-01/*.init
 -rw-r--r-- 1 txz599 p66 51K Nov 13  2019 PI-01/PI-01.init
 ```
 
-#### Inputs
+### Inputs by forcing
 * Run directory (e.g.) `/scratch/p66/txz599/work/PI-restart`
 * Ancil directory `/g/data1a/p66/txz599/data/ancil/CMIP6`
-##### 1 Solar variability
+#### 1 Solar variability
 From [Mackallah C et al. (2022)](https://www.publish.csiro.au/ES/pdf/ES21031) (2.3.1):
 
 "For ACCESS-ESM1.5, the ... model spin up was initiated prior to release of CMIP6 protocols, therefore both the spin-up and all idealised experiments, including the **piControl** were performed using the CMIP5 solar constant of 1365.65 W m−2, as it was in the
@@ -37,7 +36,7 @@ See source code:
 * [umbase_hg3/src/control/coupling/oasis3_umvars_init.F90](https://github.com/ACCESS-NRI/UM7/blob/access-esm1.5/umbase_hg3/src/control/coupling/oasis3_umvars_init.F90)
 * [umbase_hg3/src/atmosphere/short_wave_radiation/solvar.F90](https://github.com/ACCESS-NRI/UM7/blob/access-esm1.5/umbase_hg3/src/atmosphere/short_wave_radiation/solvar.F90)
 
-##### 2 Stratospheric volcanic aerosol
+#### 2 Stratospheric volcanic aerosol
 From [Mackallah C et al. (2022)](https://www.publish.csiro.au/ES/pdf/ES21031) (2.3.2):
 
 "Stratospheric volcanic aerosol optical depths (AODs), originating from explosive volcanic events, are determined
@@ -56,14 +55,13 @@ See source code:
 * [umbase_hg3/src/control/coupling/oasis3_umvars_init.F90](https://github.com/ACCESS-NRI/UM7/blob/access-esm1.5/umbase_hg3/src/control/coupling/oasis3_umvars_init.F90)
 * [umbase_hg3/src/control/top_level/glue_rad-rad_ctl2.F90](https://github.com/ACCESS-NRI/UM7/blob/access-esm1.5/umbase_hg3/src/control/top_level/glue_rad-rad_ctl2.F90)
 
-##### 3 Well-mixed GHGs
+#### 3 Well-mixed GHGs
 From [Mackallah C et al. (2022)](https://www.publish.csiro.au/ES/pdf/ES21031) (2.3.3):
 
 "The GHG concentrations are included in ACCESS models as globally uniform annual mass mixing ratios. .... 
 ACCESS-ESM1.5 uses CO2, CH4, N2O and separate values for CFC11, CFC12, CFC113, HCFC22, HFC125 and HFC134a, which together
 account for 98% of the change in the historical radiative forcing (Meinshausen et al. 2017). In the **piControl**,
 these values follow: CO2 = 284.317 ppm, CH4 = 808.25 ppb and N2O = 273.02 ppb."
-
 
 * Original `PI-01` script uses `/g/data/p66/txz599/data/ancil/CMIP6/trgas_rcp_historical_ESM.dat` which has 10 columns.
 ```
@@ -92,7 +90,7 @@ YEARS          CO2          CH4          N2O       CFC_11       CFC_12      CFC_
    1850    -0.0000e+00    2.8432e+02    8.0825e+02    2.7302e+02    0.0000e+00    0.0000e+00    0.0000e+00    0.0000e+00    -0.0000e+00    0.0000e+00    0.0000e+00    0.0000e+00    2.5000e-02    0.0000e+00    0.0000e+00    0.0000e+00    0.0000e+00    4.4466e-03    0.0000e+00    0.0000e+00    0.0000e+00    5.3000e+00    4.5700e+02    -0.0000e+00
 ```
 
-##### 4 Aerosol emissions (anthropogenic and natural)
+#### 4 Aerosol emissions (anthropogenic and natural)
 From [Mackallah C et al. (2022)](https://www.publish.csiro.au/ES/pdf/ES21031) (2.3.4):
 
 Both ACCESS-CM2 and ACCESS-ESM1.5 use emissions of black carbon, organic carbon, sulfur dioxide, dimethyl sulfide
@@ -129,7 +127,7 @@ input data originated from the ozone data sets of Morgenstern et al. (2017) for 
 (2018) for tropospheric ozone, which were interpolated from pressure levels to hybrid height coordinates by the UKMO
 (Sellar et al. 2020). For ACCESS-ESM1.5, further interpolation from 85 to 38 model levels was required."
 
-##### 6 Land use change and nitrogen deposition
+#### 6 Land use change and nitrogen deposition
 From [Mackallah C et al. (2022)](https://www.publish.csiro.au/ES/pdf/ES21031) (2.3.6):
 
 "ACCESS-ESM1.5 uses a simple land-use scheme which allows for annual changes in tile fractions, and reallocates
@@ -141,17 +139,17 @@ were mapped onto the CABLE plant functional types used in the model."
 provided by CMIP6 (Jones et al. 2016), whereas phosphorus deposition data (not provided in CMIP6) were adopted from
 simulations of the predecessor of ACCESS-ESM1.5, ACCESS-ESM1, based on datasets used in Wang et al. 2010)."
 
-##### 7 Atmosphere-only sea surface temperature and sea-ice cover forcings
+#### 7 Atmosphere-only sea surface temperature and sea-ice cover forcings
 From [Mackallah C et al. (2022)](https://www.publish.csiro.au/ES/pdf/ES21031) (2.3.7).
 
 These forcings do not apply to the **piControl** experiment.
 
-#### Outputs
+### Outputs
 * Directory `/g/data/fs38/publications/CMIP6/CMIP/CSIRO/ACCESS-ESM1-5/piControl`
 * 151 NetCDF files `r1i1p1f1/*mon/*/gn/files/d20191112/*gn_010101-060012.nc`
 
-### [coecms pre-industrial configuration](https://github.com/coecms/access-esm/tree/pre-industrial)
-#### Inputs
+## [coecms pre-industrial configuration](https://github.com/coecms/access-esm/tree/pre-industrial)
+### Inputs
   * Directory `/g/data/access/payu/access-esm/input/pre-industrial`
     * `atmosphere` contains:
 ```
@@ -165,4 +163,4 @@ BC_hi_1850_ESM1.anc  Bio_1850_ESM1.anc  Ndep_1850_ESM1.anc   OCFF_1850_ESM1.anc 
 ```
    * The `atmosphere/qrparm.mask` file has identical fieldsfile contents to `/g/data/access/projects/access/data/ancil/access_v2/atmosphere/qrparm.mask`
 
-### [ACCESS-NRI preindustrial+concentrations configuration](https://github.com/ACCESS-NRI/access-esm1.5-configs/tree/release-preindustrial%2Bconcentrations)
+## [ACCESS-NRI preindustrial+concentrations configuration](https://github.com/ACCESS-NRI/access-esm1.5-configs/tree/release-preindustrial%2Bconcentrations)
