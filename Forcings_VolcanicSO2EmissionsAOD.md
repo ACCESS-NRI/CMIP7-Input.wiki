@@ -1,6 +1,8 @@
 # Forcings: Stratospheric volcanic SO2 emissions and aerosol optical properties
 
-## [input4MIPS dataset overview](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/dataset-overviews/stratospheric-volcanic-so2-emissions-aod)
+## [input4MIPS CMIP7 dataset overview: Stratospheric volcanic SO2 emissions and aerosol optical properties](https://input4mips-cvs.readthedocs.io/en/latest/dataset-overviews/stratospheric-volcanic-so2-emissions-aod)
+emissions-aod/)
+### [CMIP7 volcanic forcing details](https://docs.google.com/document/d/1blX5kv0We1BteqWzMKs0OuhazAcAonay/edit)
 
 ## Related ACCESS projects
 ### CMIP7
