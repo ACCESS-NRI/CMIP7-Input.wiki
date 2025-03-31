@@ -1,6 +1,6 @@
 # piControl: ACCESS-ESM1.5 CMIP6 Preindustrial Control configurations and experiments
 
-## [ACCESS CMIP6 datasets paper](https://www.publish.csiro.au/ES/pdf/ES21031)
+## [ACCESS CMIP6 datasets paper: Mackallah C et al. (2022)](https://www.publish.csiro.au/ES/pdf/ES21031)
 This paper describes both the ACCESS-ESM1.6 and ACCESS-CM2 CMIP6 experiments, including the treatment of forcing data.
 Section 2.2 describes the experiments. Section 2.3 describes the forcing data. 
 CMIP6 Forcing data for ESM1.5 is described by forcing type as follows.
@@ -10,13 +10,6 @@ CMIP6 Forcing data for ESM1.5 is described by forcing type as follows.
 "In general, we adopted the same forcing files for ACCESS-CM2 as were used for HadGEM3-GC3.1 (Sellar et al. 2020),
 whereas ACCESS-ESM1.5 required further alterations to input data, including interpolation to the HadGAM2 grid, or
 the use of separately prepared ancillary data as with land-use change forcings."
-
-#### 2.3.1 Solar variability
-
-"For ACCESS-ESM1.5, the ... model spin up was initiated prior to release of CMIP6 protocols, therefore both the spin-up and all idealised experiments, including the **piControl** were performed using the CMIP5 solar constant of 1365.65 W m−2, as it was in the
-CMIP5 versions of ACCESS. ACCESS-ESM1.5 does not utilise full spectral variations."
-
-"All experiments except **PMIP** use orbital parameters corresponding to the year 2000."
 
 #### 2.3.2 Stratospheric volcanic aerosol
 
@@ -82,8 +75,33 @@ These forcings do not apply to the **piControl** experiment.
 $ ls -lh PI-01/*.init
 -rw-r--r-- 1 txz599 p66 51K Nov 13  2019 PI-01/PI-01.init
 ```
+
 #### Inputs
+* Run directory (e.g.) `/scratch/p66/txz599/work/PI-restart`
 * Ancil directory `/g/data1a/p66/txz599/data/ancil/CMIP6`
+##### 1 Solar variability
+From [Mackallah C et al. (2022)](https://www.publish.csiro.au/ES/pdf/ES21031) (2.3.1):
+
+"For ACCESS-ESM1.5, the ... model spin up was initiated prior to release of CMIP6 protocols, therefore both the spin-up and all idealised experiments, including the **piControl** were performed using the CMIP5 solar constant of 1365.65 W m−2, as it was in the
+CMIP5 versions of ACCESS. ACCESS-ESM1.5 does not utilise full spectral variations."
+
+"All experiments except **PMIP** use orbital parameters corresponding to the year 2000."
+
+* Namelist file (relative to run directory): `ATM_RUNDIR/input_atm.nml`
+* Namelist: `coupling`
+* Field: ` SC=1365.65`
+
+#### 2 Stratospheric volcanic aerosol
+From [Mackallah C et al. (2022)](https://www.publish.csiro.au/ES/pdf/ES21031) (2.3.2):
+
+"Stratospheric volcanic aerosol optical depths (AODs), originating from explosive volcanic events, are determined
+from the zonal mean data of Arfeuille et al. (2014) and Thomason et al. (2018), with aerosol optical properties in
+the solar (shortwave) and terrestrial (longwave) spectrum."
+
+"For ACCESS-ESM1.5, we derived AODs over four equal latitude bands from the simple 550 nm AOD data 
+provided for use in CMIP6 (Ziehn et al. 2020a). A small offset was applied to account for the difference in 
+the average AOD from CMIP6 and the CMIP5 data used for the ACCESS-ESM1-5 spin-up and **piControl**."
+ 
 * Ancil files:
 ```
 $ grep 1850_ESM1 PI-01/*.init
