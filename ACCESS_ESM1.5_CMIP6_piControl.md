@@ -2,8 +2,7 @@
 
 ## [ACCESS CMIP6 datasets paper: Mackallah C et al. (2022)](https://www.publish.csiro.au/ES/pdf/ES21031)
 This paper describes both the ACCESS-ESM1.6 and ACCESS-CM2 CMIP6 experiments, including the treatment of forcing data.
-Section 2.2 describes the experiments. Section 2.3 describes the forcing data. 
-CMIP6 Forcing data for ESM1.5 is described by forcing type as follows.
+Section 2.2 describes the experiments. Section 2.3 describes the forcing data as follows.
 
 ### 2.3 Forcings
 
@@ -11,51 +10,6 @@ CMIP6 Forcing data for ESM1.5 is described by forcing type as follows.
 whereas ACCESS-ESM1.5 required further alterations to input data, including interpolation to the HadGAM2 grid, or
 the use of separately prepared ancillary data as with land-use change forcings."
 
-#### 2.3.3 Well-mixed GHGs
-
-"The GHG concentrations are included in ACCESS models as globally uniform annual mass mixing ratios. .... 
-ACCESS-ESM1.5 uses CO2, CH4, N2O and separate values for CFC11, CFC12, CFC113, HCFC22, HFC125 and HFC134a, which together
-account for 98% of the change in the historical radiative forcing (Meinshausen et al. 2017). In the **piControl**,
-these values follow: CO2 = 284.317 ppm, CH4 = 808.25 ppb and N2O = 273.02 ppb."
-
-#### 2.3.4 Aerosol emissions (anthropogenic and natural)
-
-Both ACCESS-CM2 and ACCESS-ESM1.5 use emissions of black carbon, organic carbon, sulfur dioxide, dimethyl sulfide
-(DMS) and sea salt for determining optical depths from tropospheric aerosol. Sources of carbon emissions include anthropogenic fossil-fuel and biofuel burning (Hoesly et al. 2018),
-as well as the forest biomass burning emissions of van Marle et al. (2017), as per CMIP6 protocols. Sulfur dioxide emissions
-originate from both prescribed anthropogenic (Hoesly et al. 2018) and natural (volcanic degassing, calculated internally
-by climatology) sources which act as a precursor to secondary sulfate aerosol, along with DMS emissions, which are simulated interactively using prescribed seawater DMS. Sea salt emissions are also simulated interactively in both models.
-Biogenic and natural emissions are not supplied by CMIP6, and are implemented as in the setup of the UKMO CMIP6
-models (Sellar et al. 2020), including a fixed monthly climatology of terpene emissions. Mineral dust is not
-included in the aerosol schemes of either model, and is simulated separately using the six-bin mass-based scheme
-of Woodward (2011)."
-
-"... ACCESS-ESM1.5 uses the CLASSIC scheme of Bellouin et al. (2011b). Emission
-files were adopted from the setup of the UKMO GC3.1 model simulations, and were used directly in ACCESS-CM2, but
-ACCESS-ESM1.5 required regridding prior to use."
-
-#### 2.3.5 Ozone
-
-"Although some CMIP6 models simulate ozone, many prescribe ozone distributions. Both ACCESS configurations apply
-prescribed monthly ozone concentrations with ... ACCESS-ESM1.5 using zonal means. This
-input data originated from the ozone data sets of Morgenstern et al. (2017) for stratospheric ozone, and Checa-Garcia et al.
-(2018) for tropospheric ozone, which were interpolated from pressure levels to hybrid height coordinates by the UKMO
-(Sellar et al. 2020). For ACCESS-ESM1.5, further interpolation from 85 to 38 model levels was required."
-
-#### 2.3.6 Land use change and nitrogen deposition
-
-"ACCESS-ESM1.5 uses a simple land-use scheme which allows for annual changes in tile fractions, and reallocates
-carbon, nitrogen and phosphorus pools accordingly (Zhang et al. 2013; Ziehn et al. 2020a). Forcing data for changes in
-vegetation fractions were derived from the Land-Use Harmonisation 2 (LUH2) dataset (Hurtt et al. 2017), which
-were mapped onto the CABLE plant functional types used in the model."
-
-"Nitrogen and phosphorus deposition forcings are used in all ACCESS-ESM1.5 simulations. Nitrogen deposition data are
-provided by CMIP6 (Jones et al. 2016), whereas phosphorus deposition data (not provided in CMIP6) were adopted from
-simulations of the predecessor of ACCESS-ESM1.5, ACCESS-ESM1, based on datasets used in Wang et al. 2010)."
-
-#### 2.3.7 Atmosphere-only sea surface temperature and sea-ice cover forcings
-
-These forcings do not apply to the **piControl** experiment.
 
 ### ACCESS-ESM1.5 CMIP6 file system locations at NCI
 #### Configurations and experiments
@@ -104,27 +58,24 @@ See source code:
 * [umbase_hg3/src/control/coupling/oasis3_umvars_init.F90](https://github.com/ACCESS-NRI/UM7/blob/access-esm1.5/umbase_hg3/src/control/coupling/oasis3_umvars_init.F90)
 * [umbase_hg3/src/control/top_level/glue_rad-rad_ctl2.F90](https://github.com/ACCESS-NRI/UM7/blob/access-esm1.5/umbase_hg3/src/control/top_level/glue_rad-rad_ctl2.F90)
 
-* Ancil files:
-```
-$ grep 1850_ESM1 PI-01/*.init
-  OZONE_AFILE=ozone_1850_ESM1.anc
-  SULP_AFILE=scycl_1850_ESM1_v4.anc
-  SOOT_AFILE=BC_hi_1850_ESM1.anc
-  BIO_AFILE=Bio_1850_ESM1.anc
-  OCFF_AFILE=OCFF_1850_ESM1.anc
-NDEPFIL= 'NDEPFIL  : /g/data1a/p66/txz599/data/ancil/CMIP6/Ndep_1850_ESM1.anc',
-```
-* GHG concentrations: 
-  * Original `PI-01` script uses `/g/data/p66/txz599/data/ancil/CMIP6/trgas_rcp_historical_ESM.dat` which has 10 columns.
+##### 3 Well-mixed GHGs
+From [Mackallah C et al. (2022)](https://www.publish.csiro.au/ES/pdf/ES21031) (2.3.3):
+
+"The GHG concentrations are included in ACCESS models as globally uniform annual mass mixing ratios. .... 
+ACCESS-ESM1.5 uses CO2, CH4, N2O and separate values for CFC11, CFC12, CFC113, HCFC22, HFC125 and HFC134a, which together
+account for 98% of the change in the historical radiative forcing (Meinshausen et al. 2017). In the **piControl**,
+these values follow: CO2 = 284.317 ppm, CH4 = 808.25 ppb and N2O = 273.02 ppb."
+
+
+* Original `PI-01` script uses `/g/data/p66/txz599/data/ancil/CMIP6/trgas_rcp_historical_ESM.dat` which has 10 columns.
 ```
 YEARS          CO2          CH4          N2O       CFC_11       CFC_12      CFC_113      HCFC_22       HFC125      HFC134a
  kg/kg  kg/kg  kg/kg  kg/kg  kg/kg  kg/kg  kg/kg  kg/kg  kg/kg  kg/kg
 1850.  4.314801e-04 4.470459e-07 4.143596e-07 0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00
 ```
-*
-  * Current config uses `atmosphere/namelists` -> `RUN_Radiation` with `*MMR` fields with values that match the 1850 values of `trgas_rcp_historical_ESM.dat`.
+* Current config uses `atmosphere/namelists` -> `RUN_Radiation` with `*MMR` fields with values that match the 1850 values of `trgas_rcp_historical_ESM.dat`.
   * This matches the `RUN_Radiation` namelist defined at https://github.com/ACCESS-NRI/UM7/blob/access-esm1.5/umbase_hg3/src/include/common/cruntimc.h
-  * The corresponding CMIP6 ancil file is `cmip6_ancils/data/ancils/any/timeseries_1850-2014/GreenhouseGases/v1/trgas_rcp_historical.dat` which has 24 columns and uses different units.
+* The corresponding CMIP6 ancil file is `cmip6_ancils/data/ancils/any/timeseries_1850-2014/GreenhouseGases/v1/trgas_rcp_historical.dat` which has 24 columns and uses different units.
 ```
 ! historical GHG data for CMIP6 
 ! source: /group_workspaces/jasmin2/tids/CMIP6_ANCIL/data/inputs4MIPs_2017-06-08/UoM/GHGConcentrations/CMIP/UoM-CMIP-1-2-0/yr/ 
@@ -142,6 +93,61 @@ YEARS          CO2          CH4          N2O       CFC_11       CFC_12      CFC_
    YEARS      DUMM0   CO2   CH4   N2O   HFC125   HFC134a   CFC_11   CFC_12   DUMM1   CFC_113   CFC_114   CFC_115   CARB_TET   MCF   HCFC_22   HCFC_141B   HCFC_142B   HALON1211   HALON1202   HALON1301   HALON2402   CH3BR   CH3CL   DUMM2
    1850    -0.0000e+00    2.8432e+02    8.0825e+02    2.7302e+02    0.0000e+00    0.0000e+00    0.0000e+00    0.0000e+00    -0.0000e+00    0.0000e+00    0.0000e+00    0.0000e+00    2.5000e-02    0.0000e+00    0.0000e+00    0.0000e+00    0.0000e+00    4.4466e-03    0.0000e+00    0.0000e+00    0.0000e+00    5.3000e+00    4.5700e+02    -0.0000e+00
 ```
+
+##### 4 Aerosol emissions (anthropogenic and natural)
+From [Mackallah C et al. (2022)](https://www.publish.csiro.au/ES/pdf/ES21031) (2.3.4):
+
+Both ACCESS-CM2 and ACCESS-ESM1.5 use emissions of black carbon, organic carbon, sulfur dioxide, dimethyl sulfide
+(DMS) and sea salt for determining optical depths from tropospheric aerosol. Sources of carbon emissions include anthropogenic fossil-fuel and biofuel burning (Hoesly et al. 2018),
+as well as the forest biomass burning emissions of van Marle et al. (2017), as per CMIP6 protocols. Sulfur dioxide emissions
+originate from both prescribed anthropogenic (Hoesly et al. 2018) and natural (volcanic degassing, calculated internally
+by climatology) sources which act as a precursor to secondary sulfate aerosol, along with DMS emissions, which are simulated interactively using prescribed seawater DMS. Sea salt emissions are also simulated interactively in both models.
+Biogenic and natural emissions are not supplied by CMIP6, and are implemented as in the setup of the UKMO CMIP6
+models (Sellar et al. 2020), including a fixed monthly climatology of terpene emissions. Mineral dust is not
+included in the aerosol schemes of either model, and is simulated separately using the six-bin mass-based scheme
+of Woodward (2011)."
+
+"... ACCESS-ESM1.5 uses the CLASSIC scheme of Bellouin et al. (2011b). Emission
+files were adopted from the setup of the UKMO GC3.1 model simulations, and were used directly in ACCESS-CM2, but
+ACCESS-ESM1.5 required regridding prior to use."
+
+* Ancil files:
+```
+$ grep 1850_ESM1 PI-01/*.init
+  OZONE_AFILE=ozone_1850_ESM1.anc
+  SULP_AFILE=scycl_1850_ESM1_v4.anc
+  SOOT_AFILE=BC_hi_1850_ESM1.anc
+  BIO_AFILE=Bio_1850_ESM1.anc
+  OCFF_AFILE=OCFF_1850_ESM1.anc
+NDEPFIL= 'NDEPFIL  : /g/data1a/p66/txz599/data/ancil/CMIP6/Ndep_1850_ESM1.anc',
+```
+
+#### 5 Ozone
+From [Mackallah C et al. (2022)](https://www.publish.csiro.au/ES/pdf/ES21031) (2.3.5):
+
+"Although some CMIP6 models simulate ozone, many prescribe ozone distributions. Both ACCESS configurations apply
+prescribed monthly ozone concentrations with ... ACCESS-ESM1.5 using zonal means. This
+input data originated from the ozone data sets of Morgenstern et al. (2017) for stratospheric ozone, and Checa-Garcia et al.
+(2018) for tropospheric ozone, which were interpolated from pressure levels to hybrid height coordinates by the UKMO
+(Sellar et al. 2020). For ACCESS-ESM1.5, further interpolation from 85 to 38 model levels was required."
+
+##### 6 Land use change and nitrogen deposition
+From [Mackallah C et al. (2022)](https://www.publish.csiro.au/ES/pdf/ES21031) (2.3.6):
+
+"ACCESS-ESM1.5 uses a simple land-use scheme which allows for annual changes in tile fractions, and reallocates
+carbon, nitrogen and phosphorus pools accordingly (Zhang et al. 2013; Ziehn et al. 2020a). Forcing data for changes in
+vegetation fractions were derived from the Land-Use Harmonisation 2 (LUH2) dataset (Hurtt et al. 2017), which
+were mapped onto the CABLE plant functional types used in the model."
+
+"Nitrogen and phosphorus deposition forcings are used in all ACCESS-ESM1.5 simulations. Nitrogen deposition data are
+provided by CMIP6 (Jones et al. 2016), whereas phosphorus deposition data (not provided in CMIP6) were adopted from
+simulations of the predecessor of ACCESS-ESM1.5, ACCESS-ESM1, based on datasets used in Wang et al. 2010)."
+
+##### 7 Atmosphere-only sea surface temperature and sea-ice cover forcings
+From [Mackallah C et al. (2022)](https://www.publish.csiro.au/ES/pdf/ES21031) (2.3.7).
+
+These forcings do not apply to the **piControl** experiment.
+
 #### Outputs
 * Directory `/g/data/fs38/publications/CMIP6/CMIP/CSIRO/ACCESS-ESM1-5/piControl`
 * 151 NetCDF files `r1i1p1f1/*mon/*/gn/files/d20191112/*gn_010101-060012.nc`
