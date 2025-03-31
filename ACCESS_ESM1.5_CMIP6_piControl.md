@@ -82,8 +82,8 @@ CMIP5 versions of ACCESS. ACCESS-ESM1.5 does not utilise full spectral variation
 * Field: ` SC=1365.65`
 
 See source code:
-* https://github.com/ACCESS-NRI/UM7/blob/access-esm1.5/umbase_hg3/src/control/coupling/oasis3_umvars_init.F90
-* https://github.com/ACCESS-NRI/UM7/blob/access-esm1.5/umbase_hg3/src/atmosphere/short_wave_radiation/solvar.F90
+* [umbase_hg3/src/control/coupling/oasis3_umvars_init.F90](https://github.com/ACCESS-NRI/UM7/blob/access-esm1.5/umbase_hg3/src/control/coupling/oasis3_umvars_init.F90)
+* [umbase_hg3/src/atmosphere/short_wave_radiation/solvar.F90](https://github.com/ACCESS-NRI/UM7/blob/access-esm1.5/umbase_hg3/src/atmosphere/short_wave_radiation/solvar.F90)
 
 ##### 2 Stratospheric volcanic aerosol
 From [Mackallah C et al. (2022)](https://www.publish.csiro.au/ES/pdf/ES21031) (2.3.2):
@@ -101,8 +101,8 @@ the average AOD from CMIP6 and the CMIP5 data used for the ACCESS-ESM1-5 spin-up
 * Field: ` VOLCTS_val=133.8`
 
 See source code:
-* https://github.com/ACCESS-NRI/UM7/blob/access-esm1.5/umbase_hg3/src/control/coupling/oasis3_umvars_init.F90
-* https://github.com/ACCESS-NRI/UM7/blob/access-esm1.5/umbase_hg3/src/control/top_level/glue_rad-rad_ctl2.F90
+* [umbase_hg3/src/control/coupling/oasis3_umvars_init.F90](https://github.com/ACCESS-NRI/UM7/blob/access-esm1.5/umbase_hg3/src/control/coupling/oasis3_umvars_init.F90)
+* [umbase_hg3/src/control/top_level/glue_rad-rad_ctl2.F90](https://github.com/ACCESS-NRI/UM7/blob/access-esm1.5/umbase_hg3/src/control/top_level/glue_rad-rad_ctl2.F90)
 
 * Ancil files:
 ```
