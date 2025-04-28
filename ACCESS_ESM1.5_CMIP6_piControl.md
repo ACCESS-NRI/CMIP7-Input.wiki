@@ -107,6 +107,11 @@ of Woodward (2011)."
 files were adopted from the setup of the UKMO GC3.1 model simulations, and were used directly in ACCESS-CM2, but
 ACCESS-ESM1.5 required regridding prior to use."
 
+* Scripts used for historical concentrations
+Readme files in https://github.com/ACCESS-Community-Hub/CMIP6-Input-Scripts/tree/main/scripts/txz599/ACCESS-ESM_tools/aerosol_forcing describe the use of Python scripts in https://github.com/ACCESS-Community-Hub/CMIP6-Input-Scripts/tree/main/scripts/mrd599/src/python that were apparently used to process the UKCMIP6 historical NetCDF files into ancillary files. 
+
+See also https://github.com/ACCESS-NRI/CMIP7-Input/tree/51-copy-cmip6-scripts/CMIP6/scripts/esm1p5/aerosol until pull request is accepted.
+
 * Ancil files:
 ```
 $ grep 1850_ESM1 PI-01/*.init
