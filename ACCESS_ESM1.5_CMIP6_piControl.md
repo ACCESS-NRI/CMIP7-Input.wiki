@@ -118,6 +118,42 @@ $ grep 1850_ESM1 PI-01/*.init
 NDEPFIL= 'NDEPFIL  : /g/data1a/p66/txz599/data/ancil/CMIP6/Ndep_1850_ESM1.anc',
 ```
 
+For the current version of the ACCESS-ESM1.5 piControl configuration, the file [atmosphere/um_env.yaml](https://github.com/ACCESS-NRI/access-esm1.5-configs/blob/dev-preindustrial%2Bconcentrations/atmosphere/um_env.yaml) contains the definitions:
+```
+# Ancillary files
+ARCLBIOG: INPUT/biogenic_351sm.N96L38
+BIOMASS: INPUT/Bio_1850_ESM1.anc
+CHEMOXID: INPUT/sulpc_oxidants_N96_L38
+DMSCONC: INPUT/DMS_conc.N96
+NDEPFIL: INPUT/Ndep_1850_ESM1.anc
+OCFFEMIS: INPUT/OCFF_1850_ESM1.anc
+OZONE: INPUT/ozone_1850_ESM1.anc
+SOOTEMIS: INPUT/BC_hi_1850_ESM1.anc
+SULPEMIS: INPUT/scycl_1850_ESM1_v4.anc
+```
+and [config.yaml](https://github.com/ACCESS-NRI/access-esm1.5-configs/blob/dev-preindustrial%2Bconcentrations/config.yaml) contains:
+```
+submodels:
+    - name: atmosphere
+      model: um
+      ncpus: 240
+      exe: um_hg3.exe
+      input:
+        # Aerosols
+        - /g/data/vk83/configurations/inputs/access-esm1p5/modern/pre-industrial/atmosphere/aerosol/global.N96/2020.05.19/OCFF_1850_ESM1.anc
+        - /g/data/vk83/configurations/inputs/access-esm1p5/modern/pre-industrial/atmosphere/aerosol/global.N96/2020.05.19/BC_hi_1850_ESM1.anc
+        - /g/data/vk83/configurations/inputs/access-esm1p5/modern/pre-industrial/atmosphere/aerosol/global.N96/2020.05.19/scycl_1850_ESM1_v4.anc
+        - /g/data/vk83/configurations/inputs/access-esm1p5/modern/pre-industrial/atmosphere/aerosol/global.N96/2020.05.19/Bio_1850_ESM1.anc
+        - /g/data/vk83/configurations/inputs/access-esm1p5/modern/share/atmosphere/aerosol/global.N96/2020.05.19/biogenic_351sm.N96L38
+        - /g/data/vk83/configurations/inputs/access-esm1p5/modern/share/atmosphere/aerosol/global.N96/2020.05.19/sulpc_oxidants_N96_L38
+        - /g/data/vk83/configurations/inputs/access-esm1p5/modern/share/atmosphere/aerosol/global.N96/2020.05.19/DMS_conc.N96
+        # Forcing
+        - /g/data/vk83/configurations/inputs/access-esm1p5/modern/pre-industrial/atmosphere/forcing/global.N96/2020.05.19/ozone_1850_ESM1.anc
+        - /g/data/vk83/configurations/inputs/access-esm1p5/modern/pre-industrial/atmosphere/forcing/resolution_independent/2020.05.19/volcts_18502000ave.dat
+        # Land
+        - /g/data/vk83/configurations/inputs/access-esm1p5/modern/pre-industrial/atmosphere/land/biogeochemistry/global.N96/2020.05.19/Ndep_1850_ESM1.anc
+```
+
 #### 5 Ozone
 From [Mackallah C et al. (2022)](https://www.publish.csiro.au/ES/pdf/ES21031) (2.3.5):
 
