@@ -4,9 +4,10 @@
 
 ## [Guidance for production and review of forcing data for CMIP6 experiments](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/ForcingGuidance)
 
-### Note: For UK CMIP6, the Met Office consolidated the [CEDS "Anthropogenic short-lived climate forcer and CO2 emissions"](https://input4mips-cvs.readthedocs.io/en/latest/dataset-overviews/anthropogenic-slcf-co2-emissions/) and [GFED "Open biomass burning emissions"](https://input4mips-cvs.readthedocs.io/en/latest/dataset-overviews/open-biomass-burning-emissions/) datasets into a single directory,
+### Note: 
+For UK CMIP6, the Met Office consolidated the [CEDS "Anthropogenic short-lived climate forcer and CO2 emissions"](https://input4mips-cvs.readthedocs.io/en/latest/dataset-overviews/anthropogenic-slcf-co2-emissions/) and [GFED "Open biomass burning emissions"](https://input4mips-cvs.readthedocs.io/en/latest/dataset-overviews/open-biomass-burning-emissions/) datasets into a single directory,
 `tids/CMIP6_ANCIL/data/raw_sources/AerosolChemistryEmissions/1750_2014` distinguished only by dated subdirectories.
-See [MOSRS ancil #511](https://code.metoffice.gov.uk/trac/ancil/ticket/511) and [the shell script](https://code.metoffice.gov.uk/trac/ancil/browser/contrib/branches/dev/harolddyson/cmip6_utils/populate_raw_sources.sh?rev=3824) 
+See [MOSRS ancil #511](https://code.metoffice.gov.uk/trac/ancil/ticket/511) and [the shell script](https://code.metoffice.gov.uk/trac/ancil/browser/contrib/branches/dev/harolddyson/cmip6_utils/populate_raw_sources.sh?rev=3824).
 
 ## Rose/Cylc suites for producing CMIP6 ancillaries from forcings
 ### [Suite instructions](https://code.metoffice.gov.uk/trac/ancil/wiki/CMIP6/Jasmin/RoseSuite)
