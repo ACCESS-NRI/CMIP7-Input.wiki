@@ -1,6 +1,6 @@
 # Forcings: Population density
 
-## [input4MIPS dataset overview](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/dataset-overviews/population)
+## [input4MIPS dataset overview](https://input4mips-cvs.readthedocs.io/en/latest/dataset-overviews/population)
 
 ## Related ACCESS projects
 ### CMIP7
