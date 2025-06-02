@@ -1,6 +1,6 @@
 # Forcings: AMIP sea-surface temperature and sea-ice boundary forcing
 
-## [input4MIPS dataset overview](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/dataset-overviews/amip-sst-sea-ice-boundary-forcing)
+## [input4MIPS dataset overview](https://input4mips-cvs.readthedocs.io/en/latest/dataset-overviews/amip-sst-sea-ice-boundary-forcing)
 
 ## Related ACCESS projects
 ### CMIP7
