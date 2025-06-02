@@ -1,6 +1,6 @@
 # Forcings: Ozone concentrations
 
-## [input4MIPS dataset overview](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/dataset-overviews/ozone)
+## [input4MIPS dataset overview](https://input4mips-cvs.readthedocs.io/en/latest/dataset-overviews/ozone)
 
 ## Related ACCESS projects
 ### CMIP7
