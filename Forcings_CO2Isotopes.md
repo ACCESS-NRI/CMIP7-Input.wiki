@@ -1,6 +1,6 @@
 # Forcings: CO2 isotopes
 
-## [input4MIPS dataset overview](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/dataset-overviews/co2-isotopes)
+## [input4MIPS dataset overview](https://input4mips-cvs.readthedocs.io/en/latest/dataset-overviews/co2-isotopes)
 
 ## Related ACCESS projects
 ### CMIP7
