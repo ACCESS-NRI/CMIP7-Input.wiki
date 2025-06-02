@@ -1,6 +1,6 @@
 # Forcings: Land use
 
-## [input4MIPS dataset overview](https://input4mips-controlled-vocabularies-cvs.readthedocs.io/en/latest/dataset-overviews/land-use)
+## [input4MIPS dataset overview](https://input4mips-cvs.readthedocs.io/en/latest/dataset-overviews/land-use)
 
 ## Related ACCESS projects
 ### CMIP7
