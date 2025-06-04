@@ -4,22 +4,30 @@ There are four workflow candidates for the basis of CMIP forcing ancillary workf
 
    Examples:
 
-   See [UKCMIP6_Inputs](UKCMIP6_Inputs)
+   [u-aj635](https://code.metoffice.gov.uk/trac/roses-u/browser/a/j/6/3/5?order=name) `CMIP6 ancillary generation`.
+
+   See also [UKCMIP6_Inputs](UKCMIP6_Inputs).
 
 1. The Rose/Cylc 7 suites used for CMIP6 forcings for ACCESS-CM2
 
    Examples:
 
-   [u-cd511](https://code.metoffice.gov.uk/trac/roses-u/browser/c/d/5/1/1/trunk) `GA7.0 N96 ACCESS CM2 ancillary suite` 
+   [u-cd511](https://code.metoffice.gov.uk/trac/roses-u/browser/c/d/5/1/1?order=name) `GA7.0 N96 ACCESS CM2 ancillary suite`.
 
 1. The Rose/Cylc 7 suites used for GC5 and related models
 
    Examples:
 
-   [u-dj813](https://code.metoffice.gov.uk/trac/roses-u/browser/d/j/8/1/3/trunk) `GC5 Global Ancillary Suite - ANTS v1.2.0 - NCI`
+   [u-dj813](https://code.metoffice.gov.uk/trac/roses-u/browser/d/j/8/1/3?order=name) `GC5 Global Ancillary Suite - ANTS v1.2.0 - NCI`.
 
-   See [issue #10](../issues/10)
+   See also [issue #10](../issues/10).
 
 1. The Cylc 8 workflows used for CMIP7 forcings for UKESM
+
+   Examples:
+
+   [u-dk356](https://code.metoffice.gov.uk/trac/roses-u/browser/d/k/3/5/6?order=name) `UKESM - CMIP7 - ANTS v2.0.0`.
+
+   See also [UKCMIP7_AncillarySuites](UKCMIP7_AncillarySuites).
 
  
