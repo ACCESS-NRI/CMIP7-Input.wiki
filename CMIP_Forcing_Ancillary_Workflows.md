@@ -14,6 +14,8 @@ There are four workflow candidates for the basis of CMIP forcing ancillary workf
 
    [u-cd511](https://code.metoffice.gov.uk/trac/roses-u/browser/c/d/5/1/1?order=name) `GA7.0 N96 ACCESS CM2 ancillary suite`.
 
+   See also [accessdev-Trac-archive issues #383](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/383).
+
 1. The Rose/Cylc 7 suites used for GC5 and related models
 
    Examples:
