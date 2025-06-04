@@ -12,7 +12,7 @@ Examples:
 
 [u-dj813](https://code.metoffice.gov.uk/trac/roses-u/browser/d/j/8/1/3/trunk) `GC5 Global Ancillary Suite - ANTS v1.2.0 - NCI`
 
-See issue #10
+See [issue #10](../issues/10)
 
 1. The Cylc 8 workflows used for CMIP7 forcings for UKESM
 
