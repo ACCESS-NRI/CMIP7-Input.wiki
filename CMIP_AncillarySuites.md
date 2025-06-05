@@ -20,10 +20,10 @@ There are four workflow candidates for the basis of CMIP7 forcing ancillary work
    * Cylc 7.
    * Not a portable suite: there is no `site` directory.
    * Uses `ancilGeneralAero`. This in turn uses
-   ```
-   GENERALIN=$ANCIL_MASTER/aero_clims/GA6.0_antie/${VERTLEV}/v2/qrclim.${AERO}
-   ```
-     where `AERO` is one of `biog`' `biom`, `blck`, `dust`, `ocff`, `sslt`, `sulp`.
+     ```
+     GENERALIN=$ANCIL_MASTER/aero_clims/GA6.0_antie/${VERTLEV}/v2/qrclim.${AERO}
+     ```
+     where `AERO` is one of `biog`, `biom`, `blck`, `dust`, `ocff`, `sslt`, `sulp`.
 
 1. The Rose/Cylc 7 suites used for GC5 and related models
 
