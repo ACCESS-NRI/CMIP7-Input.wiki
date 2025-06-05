@@ -1,4 +1,4 @@
-There are four workflow candidates for the basis of CMIP forcing ancillary workflows for ESM1.6 and ESM3:
+There are four workflow candidates for the basis of CMIP7 forcing ancillary workflows for ESM1.6 and ESM3:
 
 1. The Rose/Cylc 7 suites used for CMIP6 forcings for UKESM
 
@@ -15,6 +15,15 @@ There are four workflow candidates for the basis of CMIP forcing ancillary workf
    [u-cd511](https://code.metoffice.gov.uk/trac/roses-u/browser/c/d/5/1/1?order=name) `GA7.0 N96 ACCESS CM2 ancillary suite`.
 
    See also [accessdev-Trac-archive issue #383](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/383).
+
+   Properties:
+   * Cylc 7.
+   * Not a portable suite: there is no `site` directory.
+   * Uses `ancilGeneralAero`. This in turn uses
+   ```
+   GENERALIN=$ANCIL_MASTER/aero_clims/GA6.0_antie/${VERTLEV}/v2/qrclim.${AERO}
+   ```
+   where `AERO` is one of `biog`' `biom`, `blck`, `dust`, `ocff`, `sslt`, `sulp`.
 
 1. The Rose/Cylc 7 suites used for GC5 and related models
 
