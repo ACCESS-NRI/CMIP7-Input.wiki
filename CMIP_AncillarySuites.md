@@ -14,7 +14,7 @@ There are four workflow candidates for the basis of CMIP7 forcing ancillary work
 
    [u-cd511](https://code.metoffice.gov.uk/trac/roses-u/browser/c/d/5/1/1?order=name) `GA7.0 N96 ACCESS CM2 ancillary suite`.
 
-   See also [accessdev-Trac-archive issue #383](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/383).
+   See also [accessdev-Trac-archive issue #383](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues/383) and [MOSRS ancil ticket #215](https://code.metoffice.gov.uk/trac/ancil/ticket/215).
 
    Properties:
    * Cylc 7.
