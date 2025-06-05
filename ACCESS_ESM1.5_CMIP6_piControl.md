@@ -93,7 +93,7 @@ YEARS          CO2          CH4          N2O       CFC_11       CFC_12      CFC_
 #### 4 Aerosol emissions (anthropogenic and natural)
 From [Mackallah C et al. (2022)](https://www.publish.csiro.au/ES/pdf/ES21031) (2.3.4):
 
-Both ACCESS-CM2 and ACCESS-ESM1.5 use emissions of black carbon, organic carbon, sulfur dioxide, dimethyl sulfide
+"Both ACCESS-CM2 and ACCESS-ESM1.5 use emissions of black carbon, organic carbon, sulfur dioxide, dimethyl sulfide
 (DMS) and sea salt for determining optical depths from tropospheric aerosol. Sources of carbon emissions include anthropogenic fossil-fuel and biofuel burning (Hoesly et al. 2018),
 as well as the forest biomass burning emissions of van Marle et al. (2017), as per CMIP6 protocols. Sulfur dioxide emissions
 originate from both prescribed anthropogenic (Hoesly et al. 2018) and natural (volcanic degassing, calculated internally
