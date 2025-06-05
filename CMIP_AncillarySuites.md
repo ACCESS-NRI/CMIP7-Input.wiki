@@ -28,7 +28,7 @@ There are four workflow candidates for the basis of CMIP7 forcing ancillary work
      ANCIL_MASTER='/g/data/access/umdir/ancil/atmos/master/'
      VERTLEV='L85_85km_20YR'
      ``` 
-     and `AERO` is one of `biog`, `biom`, `blck`, `dust`, `ocff`, `sslt`, `sulp`.
+     and `AERO` is one of `biog`, `biom`, `blck`, `dust`, `ocff`, `sslt`, `sulp`. These files are dated 2015.
 
 1. The Rose/Cylc 7 suites used for GC5 and related models
 
