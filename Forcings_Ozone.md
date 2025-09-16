@@ -13,6 +13,8 @@
 
 #### ACCESS-ESM1.5
 
+See the scripts at https://github.com/ACCESS-Community-Hub/CMIP6-Input-Scripts/tree/main/scripts/txz599/ACCESS-ESM_tools/scripts/climate_stabilisation_ozone
+
 #### ACCESS-CM2
 
 ## Related NCI file system locations
